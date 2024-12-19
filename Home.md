@@ -12,5 +12,5 @@
 - [1.0](https://docs.oasis-open.org/kmip/spec/v1.0/os/) (Obsolete)
 
 ### Areas of Interest
-- List of known KMIP Implementations
+- [List of known KMIP Implementations](https://github.com/oasis-tcs/kmip/wiki/Known-KMIP-Implementations)
 - [Recharter related organization list](https://github.com/oasis-tcs/kmip/wiki/Recharter)
