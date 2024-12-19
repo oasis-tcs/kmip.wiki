@@ -13,4 +13,4 @@
 
 ### Areas of Interest
 - List of known KMIP Implementations
-- Recharter related organization list
+- [Recharter related organization list](https://github.com/oasis-tcs/kmip/wiki/Recharter)
