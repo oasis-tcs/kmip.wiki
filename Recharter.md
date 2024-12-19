@@ -1,4 +1,4 @@
-## List of companies who have made the re-contribution statements:
+### List of companies who have made the re-contribution statements:
 - Cryptsoft
 - EMC
 - Futurex
@@ -14,14 +14,14 @@
 - Vormetric
 - Quintessence Labs
 
-List of companies who have not made re-contribution statements and are members in
+### List of companies who have not made re-contribution statements and are members in
 the new TC:
 - Axway
 - Cryptomathic
 - Dell
 - Voltage
 
-List of companies who were members on the previous TC but are not members in the new
+### List of companies who were members on the previous TC but are not members in the new
 TC (yet):
 - American Express
 - Brocade  
