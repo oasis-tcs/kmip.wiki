@@ -14,15 +14,13 @@
 - Vormetric
 - Quintessence Labs
 
-### List of companies who have not made re-contribution statements and are members in
-the new TC:
+### List of companies who have not made re-contribution statements and are members in the new TC:
 - Axway
 - Cryptomathic
 - Dell
 - Voltage
 
-### List of companies who were members on the previous TC but are not members in the new
-TC (yet):
+### List of companies who were members on the previous TC but are not members in the new TC (yet):
 - American Express
 - Brocade  
 - CA Technologies
