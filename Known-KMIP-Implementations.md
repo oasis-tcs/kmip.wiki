@@ -37,3 +37,26 @@
 | [Kryptus](https://www.kryptus.com/) | [Kryptus KMIP Java Client](https://www.kryptus.com/knet/) | | |
 | [Kryptus](https://www.kryptus.com/) | [Kryptus KMIP C++ Client](https://www.kryptus.com/knet/) | | |
 | [Kryptus](https://www.kryptus.com/) | [Kryptus KMIP JavaScript Client](https://www.kryptus.com/knet/) | | |
+| [MicroFocus](https://www.microfocus.com/) | [Enterprise Secure Key Manager](https://software.microfocus.com/en-us/products/eskm-enterprise-secure-key-management/overview) | 2018 |
+| [NetApp](http://www.netapp.com/) | [NetApp Storage Encryption]([http://www.netapp.com/us/products/storage-security-systems/netapp-storage-encryption.aspx) | 2012 |
+| [Oracle](https://www.oracle.com/index.html) | Solaris Next | 2017 |
+| [P6R](http://www.p6r.com/) | [Secure KMIP Client (SKC) SDK](https://www.p6r.com/software/skc.html) | 2014, 2015, 2016, 2018 |
+| [QuintessenceLabs](http://www.quintessencelabs.com/) | [qClient KMIP SDK](http://www.quintessencelabs.com/products/#clientSDK) | 2012, 2013, 2016, 2017, 2018 |
+| [QuintessenceLabs](http://www.quintessencelabs.com/) | [qCrypt Key Manager](http://www.quintessencelabs.com/products/encryption-key-management/) | 2012, 2013, 2016, 2017, 2018 |
+| [SafeNet](http://www.safenet-inc.com/) | [KeySecure](http://www.safenet-inc.com/data-protection/key-management/key-secure/) | 2011, 2012, 2014, 2016, 2017 |
+| [Thales e-Security](https://www.thales-esecurity.com/) | [keyAuthority](https://www.thales-esecurity.com/products-and-services/products-and-services/key-management-systems/keyauthority) | 2012, 2013, 2014, 2015 |
+| [Thales e-Security](https://www.thales-esecurity.com/) | [Vormetric Data Security Manager](https://www.thalesesecurity.com/products/data-encryption/vormetric-data-security-manager) | 2018 |
+| [Unbound](https://www.unboundtech.com/) | [Key-Control](https://www.unboundtech.com/product/unbound-key-control/) | 2018 |
+| [Vormatric](http://www.vormetric.com/) | [Data Security Manager](http://www.vormetric.com/products/enterprise-key-management/data-security-manager) | 2013, 2014, 2015 |
+
+### Commercially Available KMIP Products
+
+**NOTE:** As a general guide, an implementations noted as Commercially Available KMIP Product is included if:
+- it is generally available for sale with **claimed** KMIP support and noted on a vendor web page as such; **or**
+- an OASIS KMIP TC member can publicly state that some form of KMIP conformance has been verified.
+
+**The level of claimed conformance for any implementation should be verified independently or refer to the SNIA SSIF KMIP Conformance Program noted above.**
+
+| Company | Name |
+| :--- | :--- |
+| [BDT Media Automation](http://www.bdt.de/en/) | [Tape Libraries](http://www.bdt.de/en/products/storage-automation/references-products/) |
