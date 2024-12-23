@@ -3,6 +3,9 @@
 #### December 2024 Meeting Minutes
 - December 12, 2024
 
+#### November 2024 Meeting Minutes
+- November 14, 2024
+
 #### October 2024 Meeting Minutes
 - October 17, 2024
 
