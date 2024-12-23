@@ -60,3 +60,7 @@
 | Company | Name |
 | :--- | :--- |
 | [BDT Media Automation](http://www.bdt.de/en/) | [Tape Libraries](http://www.bdt.de/en/products/storage-automation/references-products/) |
+| [Bloombase](https://bloombase.com/index.html) | [KeyCastle](https://bloombase.com/products/spitfire/keycastle), [StoreSafe](http://www.bloombase.com/products/spitfire/storesafe/specifications.html), [Spitfire Message](http://bloombase.com/products/spitfire/messaging/specifications.html) |
+| [Brocade](http://www.brocade.com/index.page) | [Encryption SAN Switch](http://www.brocade.com/products/all/switches/product-details/encryption-switch/index.page) |
+| [Ciphercloud](http://www.ciphercloud.com/) | [Discover, Protect and Monitor Platform](http://www.ciphercloud.com/company/ciphercloud-accelerates-data-protection-in-the-cloud-with-industrys-first-discover-protect-and-monitor-platform/) |
+| [Cryptsoft](https://www.cryptsoft.com) | [KMIP C Client SDK](https://www.cryptsoft.com/index.html#kmipc), [KMIP Java Client SDK](https://www.cryptsoft.com/index.html#kmipj), [KMIP CSharp Client SDK](https://www.cryptsoft.com/index.html#kmipcs), [KMIP C++ Client SDK](https://www.cryptsoft.com/index.html#kmipcpp), [KMIP Python Client SDK](https://www.cryptsoft.com/index.html#kmippy), [KMIP C Server SDK](https://www.cryptsoft.com/index.html#kmipc_server), [KMIP Java Server SDK](https://www.cryptsoft.com/index.html#kmipj_server), [KMIP Test Suite](https://www.cryptsoft.com/index.html#all),  [Adapters, Modules and Toolkits](https://www.cryptsoft.com/index.html#all) |
