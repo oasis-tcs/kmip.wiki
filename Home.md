@@ -11,6 +11,9 @@
 - [1.1](https://docs.oasis-open.org/kmip/spec/v1.1/os/) (Obsolete)
 - [1.0](https://docs.oasis-open.org/kmip/spec/v1.0/os/) (Obsolete)
 
+### KMIP TC Meetings
+- [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings)
+
 ### Areas of Interest
 - [List of known KMIP Implementations](https://github.com/oasis-tcs/kmip/wiki/Known-KMIP-Implementations)
-- [Recharter related organization list](https://github.com/oasis-tcs/kmip/wiki/Recharter)
+- [Recharter related organization list](https://github.com/oasis-tcs/kmip/wiki/Recharter) (Historical Information Only)
