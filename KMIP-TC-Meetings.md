@@ -4,7 +4,7 @@
 - December 12, 2024
 
 #### November 2024 Meeting Minutes
-- November 14, 2024
+- [November 14, 2024](https://github.com/oasis-tcs/kmip/wiki/Minutes-2024-11-14)
 
 #### October 2024 Meeting Minutes
 - October 17, 2024
