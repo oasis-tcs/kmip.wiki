@@ -47,7 +47,7 @@
 | [Thales e-Security](https://www.thales-esecurity.com/) | [keyAuthority](https://www.thales-esecurity.com/products-and-services/products-and-services/key-management-systems/keyauthority) | 2012, 2013, 2014, 2015 |
 | [Thales e-Security](https://www.thales-esecurity.com/) | [Vormetric Data Security Manager](https://www.thalesesecurity.com/products/data-encryption/vormetric-data-security-manager) | 2018 |
 | [Unbound](https://www.unboundtech.com/) | [Key-Control](https://www.unboundtech.com/product/unbound-key-control/) | 2018 |
-| [Vormatric](http://www.vormetric.com/) | [Data Security Manager](http://www.vormetric.com/products/enterprise-key-management/data-security-manager) | 2013, 2014, 2015 |
+| [Vormetric](http://www.vormetric.com/) | [Data Security Manager](http://www.vormetric.com/products/enterprise-key-management/data-security-manager) | 2013, 2014, 2015 |
 
 ### Commercially Available KMIP Products
 
