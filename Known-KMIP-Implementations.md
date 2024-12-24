@@ -69,4 +69,4 @@
 | [Fujitsu](http://www.fujitsu.com/) | [Eternus-SF KM](http://www.fujitsu.com/global/products/computing/storage/software/eternus-sf/km/) |
 | |[Gazzang](http://www.gazzang.com/) | [Gazzang zTrustee](http://www.gazzang.com/products/ztrustee) |
 | [Hancom Secure](https://www.hsecure.co.kr/en/) | [HancomSecure KeyManager](https://www.hsecure.co.kr/en/solutions/solution_list.php?cate_cd=0104) |
-| [Hitachi Vantara](http://www.hitachivantara.com/) | [|Virtual Storage Platform G Series](https://www.hitachivantara.com/en-us/products/storage/virtual-storage-platform-g-series.html), [Virtual Storage Platform F Series](https://www.hitachivantara.com/en-us/products/storage/virtual-storage-platform-f-series.html) |
+| [Hitachi Vantara](http://www.hitachivantara.com/) | [Virtual Storage Platform G Series](https://www.hitachivantara.com/en-us/products/storage/virtual-storage-platform-g-series.html), [Virtual Storage Platform F Series](https://www.hitachivantara.com/en-us/products/storage/virtual-storage-platform-f-series.html) |
