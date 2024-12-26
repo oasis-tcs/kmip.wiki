@@ -79,5 +79,5 @@
 | [Luminex](http://www.luminex.com/) | [CGSafe](http://www.luminex.com/products/channel_gateway/cgsafe/) |
 | [MarkLogic](http://www.marklogic.com/) | [MarkLogic 9](http://www.marklogic.com/) |
 | [NetApp](http://www.netapp.com/) | [NetApp Storage Encryption](http://www.netapp.com/us/products/storage-security-systems/netapp-storage-encryption.aspx) |
-| |Netskope](http://www.netskope.com/) | [Netskope Active](http://www.netskope.com/product/) |
+| [Netskope](http://www.netskope.com/) | [Netskope Active](http://www.netskope.com/product/) |
 | [Oracle](http://http://www.oracle.com/) | [Oracle Key Vault](http://www.oracle.com/us/products/database/security/key-vault/overview/) |
