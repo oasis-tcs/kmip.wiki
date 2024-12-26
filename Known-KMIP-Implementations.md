@@ -75,3 +75,9 @@
 | [IBM](http://ibm.com/) | [XIV Storage Systems 114 and 214](http://www-01.ibm.com/common/ssi/cgi-bin/ssialias?infotype=AN&subtype=CA&htmlfid=897/ENUS213-410), [Security Key Lifecycle Manager](http://www-03.ibm.com/software/products/en/key-lifecycle-manager/) |
 | [KeyNexus](https://keynexus.net/) | [KeyNexus KMIP Server](https://keynexus.net/solutions/keynexus-kmip-server/) |
 | [Kryptus](http://www.kryptus.com/) | [Kryptus kNET HSM](https://www.kryptus.com/knet/), [Kryptus KMIP Python Client](https://www.kryptus.com/knet/), [Kryptus KMIP Java Client](https://www.kryptus.com/knet/), [Kryptus KMIP C++ Client](https://www.kryptus.com/knet/), [Kryptus KMIP JavaScript Client](https://www.kryptus.com/knet/) |
+| [Liason Technologies](http://liaison.com/) | [Encryption Key Manager](http://liaison.com/about-liaison/in-the-news/news/2013/03/24/liaison-adopts-kmip-with-encryption-key-manager) |
+| [Luminex](http://www.luminex.com/) | [CGSafe](http://www.luminex.com/products/channel_gateway/cgsafe/) |
+| [MarkLogic](http://www.marklogic.com/) | [MarkLogic 9](http://www.marklogic.com/) |
+| [NetApp](http://www.netapp.com/) | [NetApp Storage Encryption](http://www.netapp.com/us/products/storage-security-systems/netapp-storage-encryption.aspx) |
+| |Netskope](http://www.netskope.com/) | [Netskope Active](http://www.netskope.com/product/) |
+| [Oracle](http://http://www.oracle.com/) | [Oracle Key Vault](http://www.oracle.com/us/products/database/security/key-vault/overview/) |
