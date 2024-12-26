@@ -93,3 +93,10 @@
 | [ServiceMesh](http://www.servicemesh.com/) | [Agility Platform](https://assets1.csc.com/cloud/downloads/Cloud_Security_with_ServiceMesh.pdf) |
 | [Skyhigh Networks](https://www.skyhighnetworks.com/) | [Skyhigh Secure](http://www.skyhighnetworks.com/wp-content/uploads/2014/02/Skyhigh-Secure-Datasheet-0214.pdf) |
 | [Spectra Logic](https://www.spectralogic.com/) | [Spectra TFinity ExaScale](https://www.spectralogic.com/products/tfinity-exascale/) |
+| [Thales e-Security](https://www.thales-esecurity.com/) | [Vormetric Data Security Manager](https://www.thalesesecurity.com.au/products/data-encryption/vormetric-data-security-manager) |
+| [Townsend Security](http://townsendsecurity.com/) | [Alliance Key Manager](https://townsendsecurity.com/sites/default/files/AKM_DataSheet_2.pdf) |
+| [Trend Micro](http://www.trendmicro.com/us/index.html) | [SecureCloud](http://docs.trendmicro.com/all/ent/sc/v2.0/en-us/readme_runtime.txt) |
+| [Utimaco](https://hsm.utimaco.com/) | [Enterprise Secure Key Manager](https://hsm.utimaco.com/products-hardware-security-modules/key-management/eskm/) |
+| [Venafi](https://www.venafi.com/) | [Trust Protection Platform](https://www.venafi.com/products/trust-protection-platform/) |
+| [VMware](http://www.vmware.com/) | [vCenter 6.5](http://www.vmware.com/products/vcenter-server.html), [vSphere 6.5](http://www.vmware.com/products/vsphere.html), [vSAN 6.6](https://www.vmware.com/products/vsan.html) |
+| [Zettaset](http://www.zettaset.com/index.php) | [Orchestrator](http://www.zettaset.com/enterprise-hadoop-cluster-management.php) |
