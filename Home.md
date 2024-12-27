@@ -15,5 +15,5 @@
 - [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
 
 ### Areas of Interest
-- [List of known KMIP Implementations](https://github.com/oasis-tcs/kmip/wiki/Known-KMIP-Implementations) - Work in Progress
+- [List of known KMIP Implementations](https://github.com/oasis-tcs/kmip/wiki/Known-KMIP-Implementations)
 - [Recharter related organization list](https://github.com/oasis-tcs/kmip/wiki/Recharter) (Historical Information Only)
