@@ -3,7 +3,7 @@
 **NOTE:** The Following list of known KMIP implementations that have been brought to the attention of the OASIS KMIP Technical Committee.
 - The KMIP TC in no way endorses these implementations nor does it make any statements as to the suitability, quality, availability or level of conformance to the KMIP Specification or Test Cases. 
 - This list is provided as a repository for the convenience of OASIS TC Members and parties interested in the adoption of interoperable key management.
-- For product conformance please refer to the KMIP Conformance Program offered by [SNIA SSIF](http://www.snia.org/forums/SSIF/kmip).
+- For product conformance this refers to the KMIP Conformance Program offered by [SNIA SSIF](http://www.snia.org/forums/SSIF/kmip) which has now been replaced by KMIP TC interops.
 
 ### KMIP Implementations - OASIS Interoperability Tested or Conformance Tested
 
