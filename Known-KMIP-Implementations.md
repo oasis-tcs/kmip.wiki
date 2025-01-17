@@ -4,6 +4,7 @@
 - The KMIP TC in no way endorses these implementations nor does it make any statements as to the suitability, quality, availability or level of conformance to the KMIP Specification or Test Cases. 
 - This list is provided as a repository for the convenience of OASIS TC Members and parties interested in the adoption of interoperable key management.
 - For product conformance this refers to the KMIP Conformance Program offered by [SNIA SSIF](http://www.snia.org/forums/SSIF/kmip) which has now been replaced by KMIP TC interops.
+- If you need updates performed to an entry for your company you can simply open an issue on github and it will be addressed.
 
 ### KMIP Implementations - OASIS Interoperability Tested or Conformance Tested
 
