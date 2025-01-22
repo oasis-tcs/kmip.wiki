@@ -1,4 +1,3 @@
-## Meeting Minutes January 16, 2025
 ### Meeting commenced 17:00 PM US-EST
 
 #### Attendance
