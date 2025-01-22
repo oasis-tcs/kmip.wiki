@@ -4,7 +4,7 @@
 
 [3.0](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.0) (Current development version)
 
-[2.1 OASIS Specification](http://docs.oasis-open.org/kmip/kmip-spec/v2.1/os/)
+[2.1 OASIS Specification] (http://docs.oasis-open.org/kmip/kmip-spec/v2.1/os/)
 
 [2.0](https://docs.oasis-open.org/kmip/kmip-spec/v2.0/os/) (Obsolete)
 
@@ -15,6 +15,7 @@
 [1.2](https://docs.oasis-open.org/kmip/spec/v1.2/os/) (Obsolete)
 
 [1.1](https://docs.oasis-open.org/kmip/spec/v1.1/os/) (Obsolete)
+
 [1.0](https://docs.oasis-open.org/kmip/spec/v1.0/os/) (Obsolete)
 
 # TC Meetings
