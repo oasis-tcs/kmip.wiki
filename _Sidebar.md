@@ -28,9 +28,9 @@
 
 ### Latest Meetings
 
-[January 16, 2025](https://github.com/oasis-tc/kmip/wiki/Meeting-Minutes-for-January-16,-2025)
+[January 16, 2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-January-16,-2025)
 
-[December 12, 2024](https://github.com/oasis-tc/kmip/wiki/Meeting-Minutes-for-December-12,-2024)
+[December 12, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-December-12,-2024)
 
 # Areas of Interest
 
