@@ -13,34 +13,34 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [December 12, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-December-12,-2024)
 
 ##### November 2024
-- November 14, 2024
+- [November 14, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-November-14,-2024)
 
 ##### October 2024
-- October 17, 2024
+- [October 17, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-October-17,-2024)
 
 ##### September 2024
-- September 5, 2024
+- [September 5, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-September-5,-2024)
 
 ##### August 2024
-- August 22, 2024
-- August 8, 2024
+- [August 22, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-August-22,-2024)
+- [August 8, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-August-8,-2024)
 
 ##### July 2024
-- July 25, 2024
-- July 11, 2024
+- [July 25, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-July-25,-2024)
+- [July 11, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-July-11,-2024)
 
 ##### June 2024
-- June 27, 2024
+- [June 27, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-27,-2024)
 
 ##### May 2024
-- May 16, 2024
+- [May 16, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-May-16,-2024)
 
 ##### April 2024
-- April 18, 2024
+- [April 18, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-April-18,-2024)
 
 ##### March 2024
-- March 21, 2024
-- March 7, 2024
+- [March 21, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-21,-2024)
+- [March 7, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-7,-2024)
 
 ##### January 2024
 - January 11, 2024
