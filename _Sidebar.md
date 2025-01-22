@@ -26,6 +26,12 @@
 
 [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
 
+### Latest Meetings
+
+[January 16, 2025](https://github.com/oasis-tc/kmip/wiki/Meeting-Minutes-for-January-16,-2025)
+
+[December 12, 2024](https://github.com/oasis-tc/kmip/wiki/Meeting-Minutes-for-December-12,-2024)
+
 # Areas of Interest
 
 [List of known KMIP Implementations](https://github.com/oasis-tcs/kmip/wiki/Known-KMIP-Implementations)
