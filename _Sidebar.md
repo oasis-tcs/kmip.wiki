@@ -1,3 +1,7 @@
+# Home
+
+[KMIP Wiki](https://github.com/oasis-tcs/kmip/wiki)
+
 # Releases
 
 [3.1](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.1) (Planning)
