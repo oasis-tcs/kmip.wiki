@@ -423,13 +423,13 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 ##### January 2017
 - January 26, 2017
-- January 05, 2017
+- January 5, 2017
 
 <br>
 
 ## 2016
 ##### December 2016
-- December 08, 2016
+- December 8, 2016
 - December 1, 2016
 
 **Note:** KMIP Version 1.3 published on 27-December-2016
