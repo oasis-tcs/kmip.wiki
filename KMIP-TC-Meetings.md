@@ -350,8 +350,8 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - May 3, 2018
 
 ##### April 2018
-- April 13, 2018 (F2F Day 2)
-- April 12, 2018 (F2F Day 1)
+- April 13, 2018 (F2F Day Two)
+- April 12, 2018 (F2F Day One)
 - April 5, 2018
 
 ##### March 2018
@@ -417,9 +417,8 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 ##### February 2017
 - February 23, 2017
-- February 9&10, 2017 (F2F Meetings)
-- February 10, 2017
-- February 9, 2017
+- February 10, 2017 (F2F Day Two)
+- February 9, 2017 (F2F Day One)
 
 ##### January 2017
 - January 26, 2017
@@ -523,8 +522,8 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 **Note:** KMIP Version 1.2 published on 19-May-2015
 
 ##### April 2015
-- April 17, 2015 (Face to face meeting - Day 2)
-- April 16, 2015 (Face to face meeting - Day 1)
+- April 17, 2015 (F2F Day Two)
+- April 16, 2015 (F2F Day One)
 - April 2, 2015
 
 ##### March 2015
