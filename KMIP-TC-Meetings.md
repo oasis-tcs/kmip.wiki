@@ -512,7 +512,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 ##### June 2015
 - [June 25, 2015](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-25,-2015)
 - [June 18, 2015](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-18,-2015)
-- [June 11, 2015 - Still pending](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-11,-2015)
+- [June 11, 2015](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-11,-2015) - Still pending
 
 ##### May 2015
 - [May 21, 2015](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-May-21,-2015)
