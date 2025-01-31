@@ -512,7 +512,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 ##### June 2015
 - [June 25, 2015](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-25,-2015)
 - [June 18, 2015](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-18,-2015)
-- [June 11, 2015 - STILL PENDING](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-11,-2015)
+- [June 11, 2015 - Still pending](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-11,-2015)
 
 ##### May 2015
 - [May 21, 2015](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-May-21,-2015)
@@ -583,7 +583,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [May 1, 2014](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-May-1,-2014)
 
 ##### April 2014
-- [April 17, 2014](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-April-17,-2014)
+- April 17, 2014 - No minutes available
 - [April 3, 2014](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-April-3,-2014)
 
 ##### March 2014
@@ -592,8 +592,8 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 ##### February 2014
 - [February 20, 2014](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-February-20,-2014)
-- [February 13, 2014](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-February-13,-2014)
-- [February 6, 2014](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-February-6,-2014)
+- February 13, 2014 - No minutes available
+- February 6, 2014 - No minutes available
 
 ##### January 2014
 - [January 30, 2014](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-January-30,-2014)
