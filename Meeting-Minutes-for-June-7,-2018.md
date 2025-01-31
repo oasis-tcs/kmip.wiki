@@ -1,5 +1,3 @@
-# Meeting Minutes 7 June 2018
-
 ## Meeting commenced 17:01 PM US-EST
 
 - Roll Call (Tony C)
