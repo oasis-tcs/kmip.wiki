@@ -308,7 +308,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 <br>
 
-## 20218
+## 2018
 ##### December 2018
 - [December 20, 2018](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-December-20,-2018)
 - [December 13, 2018](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-December-13,-2018)
