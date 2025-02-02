@@ -37,7 +37,7 @@
 
 ## Interop Booth & Presentations
 
-- Prior to the call Tony C posted an initial cut at slides for the vendor deck
+- Prior to the call Tony C posted an initial cut at [slides](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=62818) for the vendor deck
   - Tony C noted that he went with the new OASIS logo/color scheme even though the OASIS board has not formally approved them becuase the booth is using new logo/colors and the slides should be consistent with the booth -- the TC agreed with this logic.
 - Tony C asked the TC if anyone had a chance to review and if there was any feedback
   - Tim H and Judy F provided a few comments
