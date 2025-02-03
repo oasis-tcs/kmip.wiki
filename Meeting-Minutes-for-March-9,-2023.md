@@ -49,7 +49,7 @@
 
 ## New Business
 
-- Discussion on Ephemeral Question released by Tim to the TC Document repository - ephemeral-question
+- Discussion on Ephemeral Question released by Tim to the TC Document repository - [ephemeral-question](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=70899&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
     - This suggested change will have the effect of suppressing the return of data
     - Update requested to correct Unique identifier in example response as it was inside the response payload.
     - Tim H to come back with a proposal with Spec update and test cases showing the context.
