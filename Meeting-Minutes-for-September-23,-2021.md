@@ -29,7 +29,7 @@
 
 ### KMIP wiki review
 
-- Tony C has posted working draft 13 along with the markups.
+- Tony C has posted [working draft 13](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=68954&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) along with the [markups](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=68953&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c).
 
 ## Interop Test
 
