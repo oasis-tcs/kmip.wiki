@@ -15,7 +15,7 @@
 - KMIP Interop 2020
   - Interop Process (Tony C)
 - New Business
-  - Response to Conrado Gouvêa
+  - Response to Conrado GouvÃªa
 - Next Meeting
 - Call for Additional Attendees
 - Adjourn Meeting
@@ -32,7 +32,7 @@
 
 - 60 day public review of the KMIP 2.0 Spec and Profiles as Candidate OASIS Standards has commenced. It will end on 15 October 2019.
 
-` . See `[`https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00008.html`](https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00008.html)
+  - See [60 day public review announcement](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=775052ec-577b-4a3e-b340-e9519483a86c&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - No comments have been received so far.
 
@@ -58,8 +58,8 @@
 
 ## New Business
 
-- Response to Conrado Gouvêa
-  - Tony C still needs to draft the follow-up response to Conrado Gouvêa
+- Response to Conrado GouvÃªa
+  - Tony C still needs to draft the follow-up response to Conrado GouvÃªa
 
 ## Next Meeting
 
