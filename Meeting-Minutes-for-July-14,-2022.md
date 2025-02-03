@@ -39,7 +39,7 @@
 
 ### KMIP 3.0 Usage Guide
 
-- Tim H sent out 2 sets of usage guide text for splitkey and pkcs 11
+- Tim H sent out 2 sets of usage guide text for [splitkey and pkcs 11](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=25042574-5ef7-4a72-a43b-b906badb4bd0&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Judy F Updated working copy, possibly put out an update before next meeting
 
 ## New Business
