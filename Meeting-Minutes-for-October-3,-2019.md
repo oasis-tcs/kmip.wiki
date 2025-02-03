@@ -40,7 +40,7 @@
 
 ### Name Domain Definition (Tony C)
 
-- Tony posted a spec delta showing the Name Domain Definition changes to the reflector earlier today. (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201910/msg00002.html)
+- Tony posted a spec delta showing the Name Domain Definition changes to the reflector earlier today. [Spec Delta for Name Domain Definition](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=e7b68ba3-f7dc-4631-bad7-f340e8f593a7&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - TC had a brief discussion on the wording of the first few sentences of the proposal. A deeper review of the proposal will be done during the next TC call.
 
 ### Review wiki
