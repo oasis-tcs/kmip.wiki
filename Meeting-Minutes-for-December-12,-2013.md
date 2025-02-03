@@ -53,7 +53,7 @@ Taken by Subhash Sankuratripati (Subhash) Quorum Achieved
 
 ## 4. Tim H. walkthrough of RNG proposal comments
 
-- Link [RNG Base Proposal[(https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51612&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- Link [RNG Base Proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51612&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Link [RNG Query Proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51613&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Link [RNG Attribute Proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51614&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Link [RNG Specify Proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51615&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
