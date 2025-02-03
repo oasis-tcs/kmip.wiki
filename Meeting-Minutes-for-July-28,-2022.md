@@ -38,8 +38,8 @@
 ### KMIP 3.0 Usage Guide
 
 - Judy F posted working draft 1 of the usage guide prior to the meeting containing updates to PKCS11, Split Key, and Obliterate
-  - KMIP 3.0 Usage Guide WD1
-  - KMIP 3.0 Usage Guide WD1 with marked changes
+  - [KMIP 3.0 Usage Guide WD1](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=70225&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+  - [KMIP 3.0 Usage Guide WD1 with marked changes](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=70226&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ## New Business
 
