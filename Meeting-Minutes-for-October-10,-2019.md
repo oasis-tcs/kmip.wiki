@@ -16,7 +16,7 @@
   - Interop Process (Tony C)
 - KMIP F2F 2020
 - New Business
-  - Response to Conrado Gouvêa
+  - Response to Conrado GouvÃªa
 - Next Meeting
 - Call for Additional Attendees
 - Adjourn Meeting
@@ -33,7 +33,7 @@
 
 - 60 day public review of the KMIP 2.0 Spec and Profiles as Candidate OASIS Standards has commenced. It will end on 15 October 2019.
 
-` . See `[`https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00008.html`](https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00008.html)
+  - SeeÂ [60 day public review announcement](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=775052ec-577b-4a3e-b340-e9519483a86c&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - No comments have been received so far.
 
@@ -41,7 +41,7 @@
 
 ### Name Domain Definition (Tony C)
 
-- Tony posted a spec delta showing the Name Domain Definition changes to the reflector last week. (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201910/msg00002.html)
+- Tony posted a spec delta showing the Name Domain Definition changes to the reflector last week. [Spec Delta for Name Domain Definition](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=e7b68ba3-f7dc-4631-bad7-f340e8f593a7&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - TC picked up discussion from last week. Tony C's proposal attempted to address the points raised from the discussion at the last F2F where there was a desire to make sure we addressed naming in multiple logical domains.
 - Chuck W raised a point that definitions vary based on whether one takes a client or a server view. Clients for example, connect with a server and expect unique names from that server, but the client is unaware if the server consists of logical domains.
 - Folks will mull over the proposal and what needs to be defined/clarified around naming in the KMIP Spec and revisit this at a future TC meeting.
@@ -49,7 +49,7 @@
 
 ### KMIP 2.1 Spec
 
-- Tony C posted WD4 of the KMIP 2.1 Spec to the OASIS site - (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66030)
+- Tony C posted WD4 of the KMIP 2.1 Spec to the OASIS site - [KMIP 2.1 WD04](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66030&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [Markup](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66029&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - This working draft incorporates the comments that have been raised on the previous KMIP 2.1 working draft on the reflector and via other communication methods.
 
 ### Review wiki
@@ -74,14 +74,14 @@
 
 ## New Business
 
-- Response to Conrado Gouvêa
-  - Tony C posted a draft of the follow-up response to Conrado Gouvêa to the reflector (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201910/msg00006.html)
+- Response to Conrado GouvÃªa
+  - Tony C posted a draft of the follow-up response to Conrado GouvÃªa to the reflector [Draft Message tp Conrado](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=9eda1bfd-5b62-4704-a47f-7e378193de8d&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
-**Motion for the TC to approve sending the response Tony C provided to Conrado Gouvêa**
+**Motion for the TC to approve sending the response Tony C provided to Conrado GouvÃªa**
 
 - Tim H moves, Tim C seconds. No objections, abstentions, or comments. Response approved.
 
-- Tony C will send the response to Conrado Gouvêa
+- Tony C will send the response to Conrado GouvÃªa
 
 ## Next Meeting
 
