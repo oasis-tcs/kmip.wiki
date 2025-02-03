@@ -35,7 +35,7 @@
 
 - Tim H noted that he is about half-way through creating profiles and test cases for the KMIP 3.0 proposals
 - Some test cases are now much simpler as a result of the work
-- Discussed that there needs to be an update to the KMIP 3.0 Wiki before the next meeting
+- Discussed that there needs to be an update to the [KMIP 3.0 Wiki](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.0) before the next meeting
 
 ### KMIP 3.0 Usage Guide
 
