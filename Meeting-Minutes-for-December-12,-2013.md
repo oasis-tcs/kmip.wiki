@@ -53,10 +53,10 @@ Taken by Subhash Sankuratripati (Subhash) Quorum Achieved
 
 ## 4. Tim H. walkthrough of RNG proposal comments
 
-- Link RNG Base Proposal
-- Link RNG Query Proposal
-- Link RNG Attribute Proposal
-- Link RNG Specify Proposal
+- Link [RNG Base Proposal[(https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51612&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- Link [RNG Query Proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51613&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- Link [RNG Attribute Proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51614&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- Link [RNG Specify Proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51615&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Comments received from John L. and Peter Robinson
 - Bob Lockhart (Bob L.) needs to review after return from time away
 - Proposals to be kept separate for easier discussion and implementation
@@ -64,7 +64,7 @@ Taken by Subhash Sankuratripati (Subhash) Quorum Achieved
 ## 5. KMIP and SP800-130 Meta-Data security requirements
 
 - Presented by Chuck W. & Joseph B. covered
-- Link: KMIP and SP800-130 Requirements
+- Link: [KMIP and SP800-130 Requirements](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51644&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Using KMIP to provide a method for protecting attributes appropriately including access control on the server side
 - Subhash looking for interop across servers using a common wrapping key?
 - Chuck W.Yes
@@ -77,12 +77,12 @@ Taken by Subhash Sankuratripati (Subhash) Quorum Achieved
 ## 6. Update on Cryptographic operations streaming proposal
 
 - Presented by Tim H.
-- Link: Cryptographic Streaming Proposal
+- Link: [Cryptographic Streaming Proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51616&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ## 7. Update on Cryptographic operations streaming proposal
 
 - Presented by John L.
-- Link: Cryptographic Operations Streaming Presentation
+- Link: [Cryptographic Operations Streaming Presentation](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=51620&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Need to skinny down proposals for Random to one of three options
 - Subhash would a straw poll be appropriate?
 - John L. could we split out Random?
