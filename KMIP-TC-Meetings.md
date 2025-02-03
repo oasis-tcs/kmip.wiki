@@ -30,17 +30,17 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [July 11, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-July-11,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72069&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ##### June 2024
-- [June 27, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-27,-2024)
+- [June 27, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-27,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72051&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ##### May 2024
-- [May 16, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-May-16,-2024)
+- [May 16, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-May-16,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71944&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ##### April 2024
-- [April 18, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-April-18,-2024)
+- [April 18, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-April-18,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71898&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ##### March 2024
 - [March 21, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-21,-2024)
-- [March 7, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-7,-2024)
+- [March 7, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-7,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71898&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ##### January 2024
 - [January 11, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-January-11,-2024)
