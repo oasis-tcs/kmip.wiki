@@ -48,8 +48,8 @@
 ### Code of Conduct
 
 - OASIS Board of Directors approved a Code of Conduct at its October meeting.
-- The Code of Conduct can be found here: Code of Conduct
-- A copy of the announcement email can be found here: Announcement of the Code of Conduct
+- The Code of Conduct can be found here: [Code of Conduct](https://www.oasis-open.org/policies-guidelines/oasis-participants-code-of-conduct/oasis-participants-code-of-conduct-14-october-2022/) * See Note
+- A copy of the announcement email can be found here: [Announcement of the Code of Conduct](https://www.oasis-open.org/policies-guidelines/oasis-participants-code-of-conduct/oasis-participants-code-of-conduct-14-october-2022/)
 
 ### CSNA 2.0
 
@@ -84,3 +84,5 @@
 - Tim H moves and Tim C seconds, No objections, abstentions, or comments.
 
 ## Meeting Adjourned at 17:26 US-EST
+
+**NOTE:** The code of conduct was further revised on 14 June 2023 See [OASIS Announcement](https://www.oasis-open.org/policies-guidelines/oasis-participants-code-of-conduct/)
