@@ -49,7 +49,7 @@
   - Greg S asked about how disputes would be handled. Tim H said that if a disagreement cannot be resolved between the participants, it would go to back to the TC for handling and the TC would decide how to resolve it.
   - A discussion was had about the types of graphs in section 2.1. Tony C and Judy commented that the list of graphs should be agreed upon prior to the start of the Interop. It was decided to include the list of graphs from the previous Interop as the baseline.
 
-- Tim H posted an update to the draft process with the list of the graphs in Section 2.1 KMIP TC Interop Process-2023-draft2a.pdf.
+- Tim H posted an update to the draft process with the list of the graphs in Section 2.1 [KMIP TC Interop Process-2023-draft2a.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71286&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c).
 
 **Motion to accept Draft 2a of the 2023 KMIP TC Interop Process.**
 
