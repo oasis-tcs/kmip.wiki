@@ -41,13 +41,13 @@
 
 - No responses have been received about the updated Spec.
 
-- Tim H sent an email, (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/202309/msg00017.html), proposing to add a set of cryptographic algorithm identifiers from FIPS-203, FIPS-204, and FIPS-205 into KMIP 3.0.
+- Tim H sent an email, [NIST PQC identifiers](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=3bb2d098-76d7-4996-b335-611e89512266&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19cl), proposing to add a set of cryptographic algorithm identifiers from FIPS-203, FIPS-204, and FIPS-205 into KMIP 3.0.
 
 **Motion to accept new cryptographic algorithm identifiers as per Tim H's email to the list**
 
 - Tim H moves, Tony C and Tim C seconds. No objections, abstentions, or comments. Motion passed.
 
-- Tim C asked about adding details for the LMS and XMSS algorithms to the Spec. XMSS (but not LMS) is listed in the Cryptographic Algorithm Enumeration table (Table 543, p 202). Neither LMS or XMSS parameter sets are listed in the ìDigital Signature Algorithm Enumerationî table (Table 549, p 204).
+- Tim C asked about adding details for the LMS and XMSS algorithms to the Spec. XMSS (but not LMS) is listed in the Cryptographic Algorithm Enumeration table (Table 543, p 202). Neither LMS or XMSS parameter sets are listed in the ‚ÄúDigital Signature Algorithm Enumeration‚Äù table (Table 549, p 204).
 - Tim C will send out the details of the information to be added for discussion at the next meeting.
 
 ### KMIP 3.0 Usage Guide
