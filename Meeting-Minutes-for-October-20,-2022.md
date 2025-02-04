@@ -39,12 +39,12 @@
 
 ### KMIP 3.0 Usage Guide
 
-- Bruce R reviewed the references in the KMIP 3.0 Usage Guide WD1 and provided a summary of the references that were obsolete and needed to be updated. (See <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/202210/msg00004.html>)
+- Bruce R reviewed the references in the KMIP 3.0 Usage Guide WD1 and provided a summary of the references that were obsolete and needed to be updated. See [First pass at sanitizing Usage Guide references](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=3ce4f047-3bb9-4aa0-b799-39911715457d&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Judy F has started on WD2 of the Usage Guide updating the references. Once this is complete, she will work on removing or marking outdated content (e.g., 3DES) from the UG.
 
 ## Cryptographic Usage Mask Questions posted to KMIP-Comments
 
-- The TC reviewed and discussed the question on Cryptographic Usage Mask that Alex Abell from Oracle sent to the KMIP-Comment distribution list. (See <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/202210/msg00006.html>)
+- The TC reviewed and discussed the question on Cryptographic Usage Mask that Alex Abell from Oracle sent to the KMIP-Comment distribution list. See [cryptographic usage mask after key revocation](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=9ecbe28d-4976-4549-adf3-6ce240760726&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - The KMIP Spec is actual silent with respect to the question that Alex/Alexis raised, but the TC agreed that we should consider providing more clarity on Cryptographic Usage Mask in KMIP 3.0
 - Tim H will create a proposal that will be reviewed in a future TC meeting.
 - The TC chairs will take care of responding to Alex/Alexis --- Thanking her raising the question, noting that the KMIP Spec is presently silent on the topic raised and that the KMIP TC is discussing if we need to change the Spec going forward.
