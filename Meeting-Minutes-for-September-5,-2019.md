@@ -55,7 +55,7 @@
 
 ## KMIP Interop 2020
 
-- Tony C posted the KMIP Interop Process that will be followed for the Interop RSA 2020 event last week. See <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65831>
+- Tony C posted the KMIP Interop Process that will be followed for the Interop RSA 2020 event last week. See [Interop Process](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65831&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Tony asked the TC if anyone had any comments. No comments were raised.
 - Tony C outlined the next steps for the KMIP Interop 2020
   - Finalize the list of participants by the end September
@@ -68,7 +68,7 @@
 - Response to Conrado Gouvêa
   - Tony C still needs to draft the follow-up response to Conrado Gouvêa
 - Response to Comment from Prof. René Pawlitzek (Chuck W)
-  - Chuck's draft response was sent to the reflector a few weeks ago (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00016.html). No comments have been received on the draft response.
+  - Chuck's draft response was sent to the reflector a few weeks ago [Draft Response](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=7f6b94a6-8570-4396-8a51-12ee1077aade&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c). No comments have been received on the draft response.
 
 **Motion for the TC to approve sending the response Chuck provided to the query from Prof. René Pawlitzek**
 
