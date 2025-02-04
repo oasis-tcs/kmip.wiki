@@ -28,17 +28,17 @@
 
 ## KMIP 3.0
 
-- KMIP 3.0 discussion focused on approval of the Ephemeral Handling (See <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/70899>) and ID Placeholder proposals (See <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/70941)that> were presented and discussed in previous TC meetings.
+- KMIP 3.0 discussion focused on approval of the Ephemeral Handling and ID Placeholder proposals that were presented and discussed in previous TC meetings.
 
 ### Ephemeral Handling
 
-**Motion to approve option 3 (aka explicit & wordy) of the Ephemeral Handling proposal (See <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/70899>). Option 3 changes Ephemeral to an enumeration with three options.**
+**Motion to approve option 3 (aka explicit & wordy) of the [Ephemeral Handling proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=70899&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c). Option 3 changes Ephemeral to an enumeration with three options.**
 
 - Greg S moves, Bruce R seconds. No objections, abstentions, or comments. Motion approved, KMIP 3.0 Specification, Profiles and Test Cases will be updated to reflect this approved proposal.
 
 ### ID Placeholder
 
-**Motion to approve option 5 of the ID Placeholder proposal (See <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/70941>). Option 5 removes all special handling text for ID Placeholder, makes Unique UID mandatory and ID Placeholder use explicit.**
+**Motion to approve option 5 of the [ID Placeholder proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=70941&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c). Option 5 removes all special handling text for ID Placeholder, makes Unique UID mandatory and ID Placeholder use explicit.**
 
 - Tim C moves, Bruce R seconds. No objections, abstentions, or comments. Motion approved, KMIP 3.0 Specification, Profiles and Test Cases will be updated to reflect this approved proposal.
 
