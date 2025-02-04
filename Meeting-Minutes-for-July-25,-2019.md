@@ -41,7 +41,7 @@
 
 ### KMIP 2.1 Profiles (Tim C)
 
-- Tim C has posted the [first working draft of the KMIP 2.1 Profiles](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65676&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) to the OASIS site (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65676). This WD moves the existing content (KMIP 2.0 vintage) into the KMIP 2.1 starter guide.
+- Tim C has posted the [first working draft of the KMIP 2.1 Profiles](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65676&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) to the OASIS site. This WD moves the existing content (KMIP 2.0 vintage) into the KMIP 2.1 starter guide.
 
 ### KMIP 2.1 Set Constraints and Rotate Proposals (Tim H)
 
