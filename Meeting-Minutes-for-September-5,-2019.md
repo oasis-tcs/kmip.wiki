@@ -16,7 +16,7 @@
 - Interop Process (Tony C)
 - New Business
   - Response to Comment (Chuck W)
-  - Response to Conrado Gouvêa
+  - Response to Conrado GouvÃªa
 - Next Meeting
 - Call for Additional Attendees
 - Adjourn Meeting
@@ -33,7 +33,7 @@
 
 - 60 day public review of the KMIP 2.0 Spec and Profiles as Candidate OASIS Standards has commenced. It will end on 15 October 2019.
 
-` . See `[`https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00008.html`](https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00008.html)
+  - See [60 day public review announcement](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=775052ec-577b-4a3e-b340-e9519483a86c&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - No comments have been received so far.
 
@@ -50,7 +50,7 @@
 
 ### KMIP 2.1 Specification
 
-- Tony C has posted WD3 of the KMIP 2.1 to the OASIS site: <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65856>
+- Tony C has posted WD3 of the KMIP 2.1 to the OASIS site: [KMIP 2.1 Spec WD02](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65856&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [Tracked Changes](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65855&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - This WD includes the proposals approved in last week's meeting as well as editorial/consistency changes
 
 ## KMIP Interop 2020
@@ -65,16 +65,16 @@
 
 ## New Business
 
-- Response to Conrado Gouvêa
-  - Tony C still needs to draft the follow-up response to Conrado Gouvêa
-- Response to Comment from Prof. René Pawlitzek (Chuck W)
+- Response to Conrado GouvÃªa
+  - Tony C still needs to draft the follow-up response to Conrado GouvÃªa
+- Response to Comment from Prof. RenÃ© Pawlitzek (Chuck W)
   - Chuck's draft response was sent to the reflector a few weeks ago (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00016.html). No comments have been received on the draft response.
 
-**Motion for the TC to approve sending the response Chuck provided to the query from Prof. René Pawlitzek**
+**Motion for the TC to approve sending the response Chuck provided to the query from Prof. RenÃ© Pawlitzek**
 
 - Tim H moves, John M seconds. No objections, abstentions, or comments. Response approved.
 
-- Tony C will sent the response to Prof. René Pawlitzek.
+- Tony C will sent the response to Prof. RenÃ© Pawlitzek.
 
 ## Next Meeting
 
