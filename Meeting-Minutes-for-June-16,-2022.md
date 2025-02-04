@@ -26,13 +26,13 @@
 
 ### KMIP 3.0 Specification
 
-- Greg S. posted a new working version of the KMIP 3.0 Specification document to the OASIS site (see <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=70069>)
+- Greg S. posted a new working version of the KMIP 3.0 Specification document to the OASIS site - [KMIP 3.0 Specification WD14 - Markup](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=70069&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - This update addresses a number of inconsistencies found as the Profiles and Test Cases have been put together. For exmaple, references to Link Type Reference inconsistencies have been addressed.
 - TC members should review the draft and post feedback to the reflector.
 
 ### KMIP 3.0 Profiles/Test Cases
 
-- Tim H posted a new working draft of the KMIP 3.0 Profiles document to the OASIS site (see <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=70068>)
+- Tim H posted a new working draft of the KMIP 3.0 Profiles document to the OASIS site  - [KMIP 3.0 Profiles WD03](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=70068&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Tim H noted that he is about half-way through creating profiles and test cases for the KMIP 3.0 proposals
 - Tim H recommended that given that 3.0 is a major release, all referencess and descriptions to Link should be reviewd and rationalized to make them consistent with one another. A proposal will be be brought forward at a future TC meeting.
 - Bruce R asked a questions on the need to pass an authentication credential that is called out in Section 3.1.3 of the Profiles document. Tim H noted this requirement to provide an authentication credential is only necessary when mutually authenticated TLS is not used.
