@@ -37,7 +37,7 @@
 - Greg is waiting for the PQC updates for inclusion into the Spec.
 
 - A discussion was had about adding PQC Identifiers from FIPS-203, FIPS-204, FIPS-205 into the spec.
-- Greg uploaded a document listing the PQC Identifiers - <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=71594>
+- Greg uploaded a document listing the [PQC Identifiers](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71594&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 **Motion to include the NIST PQC Identifiers from FIPS-203, FIPS-204, FIPS-205 listed in the uploaded document into the KMIP 3.0 spec**
 
