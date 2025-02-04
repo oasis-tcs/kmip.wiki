@@ -47,11 +47,13 @@
 - Plan for December 14, 2023 TC Meeting
     - TC discuss Kavi Update impact on next TC meeting.
     - TC decided to hold the meeting as planned but TC co-chairs will take some steps prior to the meeting to ensure we can run the meeting without access to the Kavi (or its replacement) platform.
+    - Judy F to set up TC Meeting Schedule for 2024 (commencing on 11 January) in hopes that the meeting series will be migrated to the new platform.
 
-`    * Judy F to set up TC Meeting Schedule for 2024 (commencing on 11 January) in hopes that the meeting series will be migrated to the new platform`  
-`    * Greg S to complete and circulate the minutes in both link and PDF form to ensure a copy is available for the next meeting`  
-`    * Agenda for next meeting to be circulated early in the week commencing Monday 11-Dec-2023`  
-`    * Greg S and Judy F will export TC Roster so that Roll Call/Attendance can be recorded offline`
+    - Greg S to complete and circulate the minutes in both link and PDF form to ensure a copy is available for the next meeting.
+
+    - Agenda for next meeting to be circulated early in the week commencing Monday 11-Dec-2023.
+
+    - Greg S and Judy F will export TC Roster so that Roll Call/Attendance can be recorded offline.
 
 ## Next Meeting
 
