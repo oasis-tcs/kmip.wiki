@@ -33,7 +33,9 @@
 
 ### KMIP 3.0 Profiles/Test Cases
 
-- Tim H uploaded updates to the Profiles (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=71163) and Test Cases (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=71164) for review.
+- Tim H uploaded updates to the Profiles and Test Cases for review:
+  - [KMIP Profiles 3.0 WD03](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71163&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+  - [KMIP Test Cases V3.0 WD03](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71164&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ### KMIP 3.0 Usage Guide
 
