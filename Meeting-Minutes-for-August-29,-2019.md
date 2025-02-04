@@ -19,7 +19,7 @@
 - Interop Process (Tony C)
 - New Business
   - Response to comment (Chuck W)
-  - Response to Conrado Gouvêa
+  - Response to Conrado GouvÃªa
 - Next Meeting
 - Call for Additional Attendees
 - Adjourn Meeting
@@ -36,7 +36,7 @@
 
 - 60 day public review of the KMIP 2.0 Spec and Profiles as Candidate OASIS Standards has commenced. It will end on 15 October 2019.
 
-` . See `[`https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00008.html`](https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00008.html)
+  - See [60 day public review announcement](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=775052ec-577b-4a3e-b340-e9519483a86c&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - No comments have been received so far.
 
@@ -53,7 +53,7 @@
 
 ### Query Asynch proposal (Bruce R)
 
-- Bruce R reviewed the Query Asynch proposal he posted to the OASIS site with the TC. See <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65832>
+- Bruce R reviewed the Query Asynch proposal he posted to the OASIS site with the TC. See [Query Asynchronous proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65832&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - John M asked if the updates were in the container format introduced in KMIP 2.0 and Bruce R noted they were.
 
 **Motion to approve the Query Asynch changes and include these changes in the KMIP 2.1 Specification.**
@@ -62,7 +62,7 @@
 
 ### Process Asynch proposal (Bruce R)
 
-- Bruce took through TC through the Process Asynchronous Request proposal he posted to the OASIS site. See <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65833>
+- Bruce took through TC through the Process Asynchronous Request proposal he posted to the OASIS site. See [Process Asynch proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65833&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Jerry S asked about the response to the next poll. Bruce R noted that the process would just change the response to the next poll to not be pending. It could be an error response.
 - Tim H noted that its essentially turned the original request into a synchronous response.
 
@@ -74,7 +74,7 @@
 
 ## KMIP Interop 2020
 
-- Tony C posted the KMIP Interop Process that will be followed for the Interop RSA 2020 event. See <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65831>
+- Tony C posted the KMIP Interop Process that will be followed for the Interop RSA 2020 event. See [Interop Process](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65831&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Tony C asked all, especially those who plan to participate in the Interop event, to review the document and the schedule contained in the document. This will discussed at next week's meeting.
 
 ## New Business
