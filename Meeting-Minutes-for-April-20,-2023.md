@@ -36,17 +36,17 @@
 
 **Ephemeral Handling**
 
-- Tim H reviewed the updates he made to the Ephemeral Question proposal based on the discussion at the last TC meeting. (See <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/70899>)
+- Tim H reviewed the updates he made to the Ephemeral Question proposal based on the discussion at the last TC meeting. See [Ephemeral Handling proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=70899&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - TC discussed the three options and weighed the pros and cons of each but did not come to a decision on which option to go with. Tim H suggested moving on to his second proposal
 
 **ID Placeholder**
 
-- Tim H presented a proposal focused on cleaning up inconsistency related to ID Placeholder in the KMIP 3.0 Spec. (See <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/70941>)
+- Tim H presented a proposal focused on cleaning up inconsistency related to ID Placeholder in the KMIP 3.0 Spec. See [ID Placeholder proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=70941&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - TC discussed the five options for ID Placeholder in the proposal
 
 - Expanded the discussion to cover both proposals and what criteria/philosophy did we want to use to select the go forward options.
     - The 'explicit and easiest to implement' selections would be option 1 for Ephemeral Handling and option 5 of ID Placeholder
-    - The 'explicit and wordy ‘selections would be option 3 for Ephemeral Handling and option 5 of ID Placeholder
+    - The 'explicit and wordy â€˜selections would be option 3 for Ephemeral Handling and option 5 of ID Placeholder
 
 - Tim H noted that irrespective of selection Usage Guide text and Test Cases will be needed.
 
