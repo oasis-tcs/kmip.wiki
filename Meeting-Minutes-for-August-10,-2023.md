@@ -42,7 +42,7 @@
 
 ## Interop
 
-- Tim H posted the draft process for the Interop (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=71258) for review at the next meeting.
+- Tim H posted the [draft process for the Interop](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71286&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) for review at the next meeting. **See Note**
 - Tim H will send the draft process directly to the vendors participating in the Interop.
 - Proposed date is October 9-20, 2023, after the ICMC conference.
 - Scope of Interop is KMIP 3.0 to vet the 3.0 Spec and Profiles and support SOUs for 3.0.
@@ -64,3 +64,5 @@
 - Tim H moves and Tim C seconds, No objections, abstentions, or comments. Meeting adjourned.
 
 ## Meeting Adjourned at 17:10 US-EST
+
+**NOTE:** OASIS Document repository converted and final revision is the only version of this document available
