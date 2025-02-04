@@ -44,7 +44,7 @@
 ## New Business
 
 - Judy F noted that the Hash then Sign Analysis that was developed under the NCCoE Migration to PQC project and which was mentioned in several KMIP TC meetings last year is now publicly available.
-    - The analysis was not released as a separate white paper but instead as Appendix C of [NIST SP 1800-38C: Quantum-Resistant Cryptography Technology Interoperability and Performance Report[(https://csrc.nist.gov/pubs/sp/1800/38/iprd-(1)) which is one of two NCCoE Migration to PQC project documents out for public review.
+    - The analysis was not released as a separate white paper but instead as Appendix C of [NIST SP 1800-38C: Quantum-Resistant Cryptography Technology Interoperability and Performance Report](https://csrc.nist.gov/pubs/sp/1800/38/iprd-(1)) which is one of two NCCoE Migration to PQC project documents out for public review.
     - Judy F will forward details of the public review to the reflector.
 
 ## Next Meeting
