@@ -44,7 +44,7 @@
 
 ### Hash then Sign
 
-- Judy sent out an email after the last meeting with ‘Hash then Sign’ discussions - <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/202301/msg00005.html>
+- Judy sent out an email after the last meeting with â€˜Hash then Signâ€™ discussions - [Link to Hash then Sign email](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=de5d4f8a-9f13-4950-a45c-120ab0088705&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Greg S will forward it to the PKCS#11 TC.
 
 ### Interop/SOUs
