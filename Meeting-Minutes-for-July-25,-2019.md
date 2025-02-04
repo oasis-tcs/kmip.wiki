@@ -16,7 +16,7 @@
 - New Business
   - Response to John Major (Tony C)
   - Response to comment (Chuck W)
-  - Response to Conrado Gouvêa
+  - Response to Conrado GouvÃªa
 - Next Meeting
 - Call for Additional Attendees
 - Adjourn Meeting
@@ -41,14 +41,14 @@
 
 ### KMIP 2.1 Profiles (Tim C)
 
-- Tim C has posted the first working draft of the KMIP 2.1 Profiles to the OASIS site (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65676). This WD moves the existing content (KMIP 2.0 vintage) into the KMIP 2.1 starter guide.
+- Tim C has posted the [first working draft of the KMIP 2.1 Profiles](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65676&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) to the OASIS site (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65676). This WD moves the existing content (KMIP 2.0 vintage) into the KMIP 2.1 starter guide.
 
 ### KMIP 2.1 Set Constraints and Rotate Proposals (Tim H)
 
 - Tim H posted the KMIP Spec deltas for two of his proposals this week. He walked the TC through both documents.
-  - The first proposal was Set Constraints (<https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65674&referring_url=%2Fkws>)
+  - The first proposal was [Set Constraints](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65674&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
     - Tim C asked why tags 66/67 were skipped -- Tim H noted this was done to accommodate for Bruce's proposals which had specified tags with these numbers.
-  - The second proposal is Rotate (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65675). The proposal defines a set of attributes that help track the automatic rotation of a key at the server.
+  - The second proposal is [Rotate](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65675&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c). The proposal defines a set of attributes that help track the automatic rotation of a key at the server.
     - Tim H did not include error codes in the update since all the work is done on the server and is not initiated by a client request.
     - Tony C asked if an auto rotation could run into a constraint that would result in an error. Tim H didn't think that case would occur but noted it was possible for an error to occur during rotation such as the server running out of space. But KMIP does not presently have an out of bands way to provide error information to a client -- only via a response to a client request. Perhaps this could be another KMIP 2.1 proposal some TC member could bring forward?
 
@@ -67,7 +67,7 @@
 
 - Chuck W is still working on the response to the email asking about why TTLV encodings are no longer included in the Test Cases.
 
-- Conrado Gouvêa (Kryptus) sent a new query on KMIP 1.4 related to the MAC/sign key wrapping option. Judy F responding providing link to KMIP 1.4 Usage Guide section which covers key wrapping use cases. Conrado was not satisfied with this response. Tony C will craft a subsequent response.
+- Conrado GouvÃªa (Kryptus) sent a new query on KMIP 1.4 related to the MAC/sign key wrapping option. Judy F responding providing link to KMIP 1.4 Usage Guide section which covers key wrapping use cases. Conrado was not satisfied with this response. Tony C will craft a subsequent response.
 
 ## Next Meeting
 
