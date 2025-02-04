@@ -43,7 +43,7 @@
 ## Interop
 
 - The Interop participants have discussed moving the start dates for testing, results collation, and results graphs back a week.
-- Tim H sent an email, (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/202310/msg00004.html), detailing the changes to the start dates.
+- Tim H sent an email, [proposed dates](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=f2c9f482-57dd-409e-a301-14bdf39a0bd2&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c), detailing the changes to the start dates.
 
 **Motion to accept the new Interop start dates for testing, results collation, and results graphs per Tim H's email to the list**
 
