@@ -30,13 +30,16 @@
 
 ### KMIP 3.0 Profiles/Test Cases
 
-- Tim H posted WD4 of the KMIP 3.0 Profiles document (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=71322), supporting profile test cases (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=71324) and the KMIP 3.0 test cases (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=71325) to the reflector.
+ - Tim H posted WD4 of the KMIP 3.0 Profiles document, supporting profile test cases and the KMIP 3.0 test cases to the reflector.
+   - [KMIP 3.0 Profiles WD04](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71322&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [Markup](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71323&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+   - [KMIP Profile 3.0 Test Cases](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71324&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+   - [KMIP 3.0 Test Cases WD04](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71325&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - The KMIP 3.0 Test Case document is pending
 - Assumption is that these documents will be the baseline for the upcoming Interop and cover the new v3.0 content that we want to test in the Interop
 
 ### KMIP 3.0 Specification
 
-- Greg S posted WD15 of the KMIP 3.0 Specification (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=71321) to the reflector.
+- Greg S posted WD15 of the KMIP 3.0 Specification  to the reflector. [KMIP 3.0 Specification WD15](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71321&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [Markup](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71320&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - This version of the Spec aligns with the updated Profiles and Test Cases that were also published this week.
 
 ### KMIP 3.0 Usage Guide
