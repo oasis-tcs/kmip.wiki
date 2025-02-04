@@ -50,7 +50,7 @@
 
 ### KMIP 2.1 Specification
 
-- Tony C has posted WD3 of the KMIP 2.1 to the OASIS site: [KMIP 2.1 Spec WD02](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65856&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [Tracked Changes](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65855&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- Tony C has posted WD3 of the KMIP 2.1 to the OASIS site: [KMIP 2.1 Spec WD03](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65856&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [Tracked Changes](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65855&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - This WD includes the proposals approved in last week's meeting as well as editorial/consistency changes
 
 ## KMIP Interop 2020
