@@ -34,8 +34,7 @@
 - The KMIP 2.1 Specification and KMIP 2.1 Profiles documents were published as Committee Specifications in mid-December. They may be accessed at the following links:
     - KMIP 2.1 Specification: <https://docs.oasis-open.org/kmip/kmip-spec/v2.1/csd01/kmip-spec-v2.1-csd01.docx>
     - KMIP 2.1 Profiles: <https://docs.oasis-open.org/kmip/kmip-profiles/v2.1/csd01/kmip-profiles-v2.1-csd01.docx>
-
-`    * Test Cases:  `[`https://docs.oasis-open.org/kmip/kmip-profiles/v2.1/csd01/test-cases/`](https://docs.oasis-open.org/kmip/kmip-profiles/v2.1/csd01/test-cases/)
+    -Â TestÂ Cases:Â Â [https://docs.oasis-open.org/kmip/kmip-profiles/v2.1/csd01/test-cases/](https://docs.oasis-open.org/kmip/kmip-profiles/v2.1/csd01/test-cases/)
 
 - Tony C spoke to TCAdmin regarding the process that needs to be followed if the TC needs to amend these committee specifications based on the Interop testing results. Essentially the document editors will need to issue new working draft versions (picking up at the next working draft number) and once the TC is fine with the documents a new ballot to move the documents (back) to Committee Specification level will be needed.
 - The TC briefly reviewed the two remaining items for KMIP 2.1 on the wiki (https://wiki.oasis-open.org/kmip/2.1).
