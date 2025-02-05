@@ -43,7 +43,7 @@
 - July 2 meeting is cancelled due to it being close to the holiday weekend. There were no objections.
 - Plan is to stick with weekly meetings until there are quorum issues.
 
-`Next TC Meeting: July 09, 2020`
+NextÂ TCÂ Meeting:Â JulyÂ 09,Â 2020
 
 ## Call for Additional Attendees (Tony C)
 
