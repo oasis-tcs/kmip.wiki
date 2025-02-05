@@ -29,7 +29,7 @@
 
 ### Approve Spec & Profiles
 
-**Motion to approve the Co-Chairs making a non-material change to update the acknowledgement list within the KMIP v2.1 Specification and Profiles Committee Specifications and requesting that TC Administration hold a Special Majority Vote to approve submitting Key Management Interoperability Protocol Specification v2.1 Committee Specification at <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/67433/kmip-spec-v2.1-cs01a.docx> and Key Management Interoperability Protocol Profiles v2.1 Committee Specification at <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/67435/kmip-profiles-v2.1-cs01a.docx> as Candidate OASIS Standards.**
+**Motion to approve the Co-Chairs making a non-material change to update the acknowledgement list within the KMIP v2.1 Specification and Profiles Committee Specifications and requesting that TC Administration hold a Special Majority Vote to approve submitting Key Management Interoperability Protocol Specification v2.1 Committee Specification at <https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=67433&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c> and Key Management Interoperability Protocol Profiles v2.1 Committee Specification at <https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=67435&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c> as Candidate OASIS Standards.**
 
 - Tim H moves, Chuck seconds. No objections, abstentions, or comments. Motion approved.
 
