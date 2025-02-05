@@ -18,7 +18,7 @@ Meeting Commenced at 9:08 AM PST
 
 **Interop Review (Tony C)**
 
-[RSA2020 Interop Review_v3.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66740)
+[RSA2020 Interop Review_v3.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66740&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tony C provided a summary of the Interop event which occurred at the end of 2019.
 
@@ -54,7 +54,7 @@ Meeting Commenced at 9:08 AM PST
 
 **Automation Problem Domain (Key Management Automation) (Tim C)**
 
-> [140-Automation Problem Domain.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66752)
+[140-Automation Problem Domain.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66752&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tim C took the TC through his presentation setting the context for need for key management automation.
 
@@ -70,7 +70,7 @@ Meeting Commenced at 9:08 AM PST
 
 **Automation Architecture (Tim H)**
 
-[Automation Architecture.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66719)
+[Automation Architecture.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66719&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tim H went through his presentation. He took a step back reviewing historical proposals to determine why KMIP has not tackled automation before now.
 
