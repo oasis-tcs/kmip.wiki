@@ -34,7 +34,7 @@
 
 ## Interop Test
 
-- Tony C posted an updated KMIP TC Interoperability Test Process to the OASIS site (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=68570)
+- Tony C posted an updated KMIP TC Interoperability Test Process to the OASIS site - [KMIP TC Interoperability Test Process V1.0](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=68570&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Tony C did a walkthrough of this new process with the TC, highlighting the changes given that this Interop Test would not be done in conjunction with the RSA Conference and the OASIS Booth.
 
 **Motion to approve the updated KMIP TC Interoperability Test Process for use during the 2021 KMIP TC Interop**
