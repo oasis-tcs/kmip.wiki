@@ -20,7 +20,7 @@ Restarted roll call at 9:27 AM PST
 
 **Interop 2020 Revisited**
 
-- Revisited Interop 2020 discussion from Day One to address concerns Quintessence Labs (Q-Labs) raised with the reporting of some of the Interop results. Specifically the concerns are with the results presented in slides 14 and 16 of the Interop Results presentation ([RSA2020 Interop Review_v3.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66740)) presented on Day One of the KMIP TC F2F.
+- Revisited Interop 2020 discussion from Day One to address concerns Quintessence Labs (Q-Labs) raised with the reporting of some of the Interop results. Specifically the concerns are with the results presented in slides 14 and 16 of the Interop Results presentation ([RSA2020 Interop Review_v3.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66740&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)) presented on Day One of the KMIP TC F2F.
 
 - The Interop Test results used to create this Interop summary presentation were reviewed and approved within the KMIP Interop sub technical committee, but the actual slides that presented the summary of the Interop event were not distributed to the KMIP Interop participants for review prior to being presented to the full KMIP TC at Day One of the KMIP TC F2F.
 
