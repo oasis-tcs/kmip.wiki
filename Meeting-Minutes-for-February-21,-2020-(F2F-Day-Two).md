@@ -108,8 +108,6 @@ Restarted roll call at 9:27 AM PST
 
 - Tim led the TC in a discussion on name lifecycle.
 
-&nbsp;
-
 - KMIP has different ‘names’ for things. There is also a lifecycle where things can be ‘renamed’. This lifecycle is not like UID.
 
 - Users of KMIP often expect what they have ‘named’ stays with the value and of course that is not always the case. The names could be changed.
@@ -259,8 +257,6 @@ Bruce R presented on group hierarchy.
 **Meeting Review (Tony C & Judy F)**
 
 - TC revisited items tabled from yesterday’s meeting.
-
-&nbsp;
 
 - *What happens when links breaks?*
 
