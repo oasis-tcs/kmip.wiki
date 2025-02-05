@@ -26,7 +26,7 @@
 - Anthony B reviewed the proposed spec delta for Batching.
 - There were no questions or comments about the proposal.
 
-**`Motion to accept the spec delta as proposed by Anthony B for Batching for inclusion in version 3.0 of the Spec`**
+**Motion to accept the spec delta as proposed by Anthony B for Batching for inclusion in version 3.0 of the Spec**
 
 - Tim C moves, Judy seconds. No objections, abstentions, or comments. Motion approved.
 
@@ -37,7 +37,7 @@
 - Bruce and Judy noted a couple of needed editorial updates.
 - There were no other questions or comments about the proposal.
 
-**`Motion to accept the spec delta as proposed by Chuck W for Split Key Polynomial for inclusion in version 3.0 of the Spec`**
+**Motion to accept the spec delta as proposed by Chuck W for Split Key Polynomial for inclusion in version 3.0 of the Spec**
 
 - Bruce moves, Tim C seconds. No objections, abstentions, or comments. Motion approved.
 
@@ -48,7 +48,7 @@
 - Agreed spec has chosen to be explicit about identifiers so proposal to remain as posted.
 - There were no other questions or comments about the proposal.
 
-**`Motion to accept the spec delta as proposed by Tim H for Automation Architecture for inclusion in version 3.0 of the Spec`**
+**Motion to accept the spec delta as proposed by Tim H for Automation Architecture for inclusion in version 3.0 of the Spec**
 
 - Tim C moves, Greg seconds. No objections, abstentions, or comments. Motion approved.
 
