@@ -34,7 +34,7 @@
 
 ### Obliterate Spec Deltas
 
-- Anthony B walked the TC though the spec deltas for the new Obliterate Operation. See (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=67650)
+- Anthony B walked the TC though the spec deltas for the new [Obliterate Operation](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=67650&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c).
 
 - Chuck asked if the operation should return the UUID of what was Obliterated (mimicking what the Destroy operation does)
     - Anthony B didn't include this since the client sending the request had the UUID to make the request
