@@ -82,8 +82,6 @@ Meeting Commenced at 9:08 AM PST
 
   - Make sure we don’t mix these with the existing managed objects. But can certainly ‘borrow’ from the existing formats and leverage operations on both object classes.
 
-&nbsp;
-
 - TC members raised questions and discussed Tim H’s proposal.
 
   - Sue G: Won’t system level objects potentially be at a higher level than user objects – so isn’t there a hierarchical/access control model needed? Tim H agreed this is needed and there is a presentation planned for Day 2 of the F2F to cover this topic.
@@ -96,11 +94,9 @@ Meeting Commenced at 9:08 AM PST
 
 **User Handling (Clients and Credentials as Users) (Tim H)**
 
-[Clients and Credentials as Users.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66720)
+[Clients and Credentials as Users.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66720&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tim review the existing Client and Credential capabilities in KMIP.
-
-&nbsp;
 
 - It is possible to build a KMIP implementation without ever using a credential.
 
@@ -122,8 +118,6 @@ Meeting Commenced at 9:08 AM PST
 
 - Discussion then turned to Credential and which of two approaches should be taken.
 
-&nbsp;
-
 - Credential as a System Object: Credential is currently focused on what a client needs in order to do its job. Server would need more information in order to do its job.
 
 - Credential stays as is as a passing mechanism.
@@ -138,7 +132,7 @@ Meeting Commenced at 9:08 AM PST
 
 **Alternate Encoding Format (Anthony B)**
 
-[Alternate Encoding Format.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66721)
+[Alternate Encoding Format.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66721&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Anthony B took the TC though his presentation.
 
@@ -162,7 +156,7 @@ Meeting Commenced at 9:08 AM PST
 
 **NVMe KPIO (Judy F)**
 
-[NVMeKPIO-KMIPF2FFeb2020.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66707)
+[NVMeKPIO-KMIPF2FFeb2020.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66707&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Judy F presented the NVMe Key Per IO concept which is going through standardization in NVMe and TCG.
 
@@ -174,7 +168,7 @@ Meeting Commenced at 9:08 AM PST
 
 **PKCS#11 Test Cases (Tim H)**
 
-[PKCS11 XML for KMIP test cases.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66722)
+[PKCS11 XML for KMIP test cases.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66722&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - PKCS \#11 3.1 will be adding an XML-based test case notation. This aligns PKCS \#11 with what KMIP test notation and in turn facilitates having a test case in PKCS#11 be reusable in a KMIP test case.
 
@@ -190,7 +184,7 @@ Meeting Commenced at 9:08 AM PST
 
 **Split Key (Anthony B)**
 
-[SplitKey.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66723)
+[SplitKey.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66723&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Anthony presented three problems related to supporting and managing Split Keys with KMIP along with proposed changes to KMIP to address these problems.
 
@@ -226,7 +220,7 @@ Meeting Commenced at 9:08 AM PST
 
 **Client Mutual Authentication (Tim H)**
 
-[Client Mutual Authentication.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66724)
+[Client Mutual Authentication.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66724&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tim H provided the KMIP history on Client Mutual Authentication and proposed changes for KMIP NG.
 
@@ -254,7 +248,7 @@ Meeting Commenced at 9:08 AM PST
 
 **Miscellaneous – Batch (Anthony B)**
 
-[Batching.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66725)
+[Batching.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66725&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Anthony discussed issues with Batch related attributes and proposed three be removed in KMIP NG.
 
@@ -270,7 +264,7 @@ Meeting Commenced at 9:08 AM PST
 
 **Obliterate (Anthony B)**
 
-[Obliterate.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66726)
+[Obliterate.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66726&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Anthony present his proposal for an Obliterate operation for cases where Destroy is not enough.
 
@@ -298,7 +292,7 @@ Meeting Commenced at 9:08 AM PST
 
 **Identifiers or References (Tim H)**
 
-[Identifiers or References.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66727)
+[Identifiers or References.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66727&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tim H noted that Unique Identifier and several other attributes are defined as TextString
 
@@ -322,15 +316,13 @@ Meeting Commenced at 9:08 AM PST
 
 **Locate Predicates (Anthony B)**
 
-[Locate Predicates.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66728)
+[Locate Predicates.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66728&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Anthony presented some limitations with the Locate operation.
 
   - Locate supports equality searches except for data ranges which is presently a hack to make it work.
 
   - Located does not support negation type searches.
-
-&nbsp;
 
 - Anthony proposed adding explicit operators (Greater Than, Less Than) to Locate. This will allow specific data ranges to be met.
 
