@@ -35,7 +35,7 @@
 
 ### Hierarchy of Groups Spec Deltas
 
-- Bruce R. presented the spec deltas associated with the Hierarchy of Groups proposal. See (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=67698)
+- Bruce R. presented the spec deltas associated with the [Hierarchy of Groups proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=67698&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c).
 - Bruce R did note that given the current industry efforts to remove offensive terminology he is not sure that parent/child terms can continued to be used but for now he left this in the proposal for now until further guidance is provided by OASIS.
 
 **Motion to approve the Hierarchy of Groups Spec Deltas in the KMIP 3.0 Specification.**
