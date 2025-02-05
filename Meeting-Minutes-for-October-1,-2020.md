@@ -27,7 +27,7 @@
 - Tim H reviewed the proposed spec delta for User Credential.
 - There were no questions or comments about the proposal.
 
-**`Motion to accept the spec delta as proposed by Tim H for User Credential for inclusion in version 3.0 of the Spec`**
+**Motion to accept the spec delta as proposed by Tim H for User Credential for inclusion in version 3.0 of the Spec**
 
 - Greg moves, Judy seconds. No objections, abstentions, or comments. Motion approved.
 
