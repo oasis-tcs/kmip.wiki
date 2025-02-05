@@ -35,11 +35,11 @@
 - Test Cases have been well tested and the word document containing the list of Test Cases and references has been posted.
 - There were no comments or concerns with moving the Usage Guide and Test Cases forward.
 
-**Motion to approve the Key Management Interoperability Protocol Test Cases Version 2.1 Working Draft 02 (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/67127/kmip-testcases-v2.1-wd02.docx) and all associated artifacts packaged together at <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/66580/kmip-testcases-v2.1-wd02.zip> as a Committee Note and designate the docx version of the note as authoritative.**
+**Motion to approve the [Key Management Interoperability Protocol Test Cases Version 2.1 Working Draft 02](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=67127&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and all associated artifacts packaged together at [kmip-testcases-v2.1-wd02.zip](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66580&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) as a Committee Note and designate the docx version of the note as authoritative.**
 
 - Tim H moves, Chuck seconds. No objections, abstentions, or comments. Motion approved.
 
-**Motion to approve the Key Management Interoperability Protocol Usage Guide Version 2.1 Working Draft 01 (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/66666/kmip-ug-v2.1-wd01.docx) as a Committee Note and designate the docx version of the note as authoritative.**
+**Motion to approve the [Key Management Interoperability Protocol Usage Guide Version 2.1 Working Draft 01 ](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66666&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) as a Committee Note and designate the docx version of the note as authoritative.**
 
 - Chuck moves, Tim C seconds. No objections, abstentions, or comments. Motion approved.
 
