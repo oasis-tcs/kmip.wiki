@@ -60,11 +60,9 @@ Restarted roll call at 9:27 AM PST
 
 **Name Representation (Bruce R)**
 
-[Name Representation.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66733)
+[Name Representation.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66733&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Bruce R discussed how names are currently represented in KMIP.
-
-&nbsp;
 
 - He noted that Name has an odd structure which allows different representations but most KMIP implementations use TextString.
 
@@ -80,11 +78,9 @@ Restarted roll call at 9:27 AM PST
 
 **Link Representation (Bruce R)**
 
-[Link Representation.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66734)
+[Link Representation.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66734&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Bruce outlined the issues with Link where very different Link types are bundled together.
-
-&nbsp;
 
 - There are single instance links which are actually multi instanced
 
@@ -94,11 +90,7 @@ Restarted roll call at 9:27 AM PST
 
 - Bruce proposed a change to KMIP where each Link Type becomes a new attribute and can be used clarify the name of the different Link Types like whether they are single vs multi instance
 
-&nbsp;
-
 - Mark J asked about what would happen to an object created with Links in KMIP 2.x but then accessed using this new Links approach in KMIP 3.x?
-
-&nbsp;
 
 - Servers would need to support both the old and new representations of Link in order to satisfy clients operating at different KMIP versions.
 
@@ -112,7 +104,7 @@ Restarted roll call at 9:27 AM PST
 
 **Name Lifecycle (Tim H)**
 
-[Name Lifecycle.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66735)
+[Name Lifecycle.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66735&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tim led the TC in a discussion on name lifecycle.
 
@@ -162,11 +154,9 @@ Restarted roll call at 9:27 AM PST
 
 **Grouping Objects (Tim H)**
 
-[Grouping Objects.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66736)
+[Grouping Objects.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66736&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tim H discussed how existing KMIP versions handle groups of objects.
-
-&nbsp;
 
 - Technically KMIP v1.x and v2.x really do not group objects. We allow objects to be put into groups, but it’s a recommendation not a requirement. Currently we have an Object Group attribute which is defined as a TextString, but there are no semantics.
 
@@ -198,19 +188,13 @@ Restarted roll call at 9:27 AM PST
 
 - Mark J moves, Greg S seconds. No objections or abstentions. Comments below. Motion approved.
 
-&nbsp;
-
 - Comments on Motion:
-
-&nbsp;
 
 - John L is happy with looking at a group concept, but he thinks of groups as a container and in this proposal, group is not a container.
 
 - Jim S noted that TC needs to address destroying an object and then creating a new object with same name in general and more specifically in this group concept.
 
   - Tim H noted the proposal was intended to be building blocks, which can be used to create more detailed concepts.
-
-&nbsp;
 
 - Tony C wanted a way to get rid of a group without removing all members from groups.
 
@@ -220,7 +204,7 @@ Restarted roll call at 9:27 AM PST
 
 **Group Hierarchy (Bruce R)**
 
-[Group Hierarchy.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66737)
+[Group Hierarchy.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66737&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 Bruce R presented on group hierarchy.
 
@@ -242,7 +226,7 @@ Bruce R presented on group hierarchy.
 
 **Lists of Groups (Tim H)**
 
-[Lists of Groups.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66738)
+[Lists of Groups.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66738&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tim H presented the List of Groups proposal
 
@@ -256,7 +240,7 @@ Bruce R presented on group hierarchy.
 
 **Other Objects (Other System Objects) (Tim H)**
 
-[Other System Objects.pdf](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66739)
+[Other System Objects.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66739&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tim presented other candidates that could be system objects: Object Defaults, Rights, Groups, System (aka the system itself).
 
