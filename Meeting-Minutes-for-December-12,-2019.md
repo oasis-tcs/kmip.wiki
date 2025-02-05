@@ -10,19 +10,19 @@
 - Approve Previous Meeting Minutes (Nov 21, 2019)
 - KMIP 2.1
 
-  \* Status & Wiki review
+Â  \* Status & Wiki review
 
 - KMIP Interop 2020
 
-  \* Status update (Tony C)
+Â  \* Status update (Tony C)
 
 - KMIP F2F 2020
 
-  \* Joint TC Dinner with PKCS#11
+Â  \* Joint TC Dinner with PKCS#11
 
 - New Business
 
-  \* Regular meeting timeslot   \* Holiday season meeting schedule
+Â  \* Regular meeting timeslot Â  \* Holiday season meeting schedule
 
 - Next Meeting
 - Call for Additional Attendees
@@ -79,8 +79,7 @@
 - Since the usage guide is non-normative it does not need the same lead time as the spec and profiles.
 - Nothing has come up from Interop that would affect the spec or profile, just a few issues with the test cases.
 
-**Motion that the TC approve: - KMIP Specification V2.1 WD05 and all associated artifacts packaged together in https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/66207/kmip-spec-v2.1-wd05.docx; and - KMIP Profiles V2.1 WD01 and all associated artifacts packaged together in <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65676/kmip-profiles-v2.1-wd01.docx> and <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/66328/kmip-profiles-v2.1-wd01b.zip> as Committee Specification Drafts and designate the .doc version of the specifications as authoritative.**
-
+**Motion that the TC approve: - KMIP Specification V2.1 WD05 and all associated artifacts packaged together inÂ [https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/66207/kmip-spec-v2.1-wd05.docx](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66207&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c); and - KMIP Profiles V2.1 WD01 and all associated artifacts packaged together in [https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65676/kmip-profiles-v2.1-wd01.docx](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66275&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/66328/kmip-profiles-v2.1-wd01b.zip](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66328&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) as Committee Specification Drafts and designate the .doc version of the specifications as authoritative.**
 - Tim H moves, Chuck seconds. No objections, abstentions, or comments. Motion approved.
 
 - Tony and Judy will coordinate to put the request through.
