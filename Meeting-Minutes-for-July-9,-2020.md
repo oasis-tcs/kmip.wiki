@@ -47,7 +47,7 @@
 
 - The Zoom meeting ID will need to change to accommodate using a meeting password. Tony C will be sending out the updated meeting info directly to the regular members.
 
-`Next TC Meeting: July 16, 2020`
+NextÂ TCÂ Meeting:Â JulyÂ 16,Â 2020
 
 ## Call for Additional Attendees (Tony C)
 
