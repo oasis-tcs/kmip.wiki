@@ -31,7 +31,7 @@
 
 ### PKCS#11 Profile Review
 
-- Tim H walked through the PKCS#11 Profile that he had posted to the OASIS site last week (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=68324)
+- Tim H walked through the PKCS#11 Profile that he had posted to the OASIS site last week [kmip-profiles-v3.0-wd02-pkcs11-xml.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=68324&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Profile improves human readability of the PKCS#11 profile for testing.
 - No questions raised on the profile deltas
 - Tony C spoke with TCAdmin (Chet E.) regarding the approach that was taken in this Profile to include the yet to be finalized PKCS#11 Profiles 3.1 as a normative reference. Chet indicated that approach was fine with two caveats:
