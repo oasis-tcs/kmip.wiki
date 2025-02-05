@@ -22,11 +22,11 @@
 
 - There were no questions or comments about the comment resolution log.
 
-**Motion to accept the published version of the KMIP Spec v2.1 CS01 PR Comment Resolution Log as posted on October 26 2020.**
+**Motion to accept the published version of the [KMIP Spec v2.1 CS01 PR Comment Resolution Log](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=67887&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) as posted on October 26 2020.**
 
 - Judy moves, Tony C seconds. No objections, abstentions, or comments. Motion approved.
 
-**Motion to approve the Co-Chairs requesting that TC Administration hold a Special Majority Vote to approve KMIP Specification v2.1 Working Draft 07 as Candidate OASIS Standard and present this Candidate OASIS Standard to the membership for an OASIS Standard vote in accordance with the procedures documented in 3.4.2, Public Review of a Candidate OASIS Standard in the OASIS TC Process. By passing this motion, the TC affirms that (a) Working Draft 07 contains changes from Candidate OASIS Standard 01; (b) that the changes made are documented in <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/67887/KMIP-Spec-v2.1-CS-PR-Comments-TC%20Response-Final.pdf>; (c) that these changes are Non-Material; and (d) that these changes are made ONLY to address the comments received during the public review period.**
+**Motion to approve the Co-Chairs requesting that TC Administration hold a Special Majority Vote to approve [KMIP Specification v2.1 Working Draft 07](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=67909&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) as Candidate OASIS Standard and present this Candidate OASIS Standard to the membership for an OASIS Standard vote in accordance with the procedures documented in 3.4.2, Public Review of a Candidate OASIS Standard in the OASIS TC Process. By passing this motion, the TC affirms that (a) Working Draft 07 contains changes from Candidate OASIS Standard 01; (b) that the changes made are documented in [https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/67887/KMIP-Spec-v2.1-CS-PR-Comments-TC%20Response-Final.pdf](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=67887&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c); (c) that these changes are Non-Material; and (d) that these changes are made ONLY to address the comments received during the public review period.**
 
 - Tim H moves, Tim C seconds. No objections, abstentions, or comments. Motion approved.
 
