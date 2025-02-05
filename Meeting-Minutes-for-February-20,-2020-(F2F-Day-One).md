@@ -188,21 +188,15 @@ Meeting Commenced at 9:08 AM PST
 
 - Anthony presented three problems related to supporting and managing Split Keys with KMIP along with proposed changes to KMIP to address these problems.
 
-1.  Problem: There are multiple polynomials (GFs) over which the splitting algorithms are calculated.
+1.  Problem: There are multiple polynomials (GFs) over which the splitting algorithms are calculated.<br>Solution: Add a new **Split Key Polynomial** attribute. The attribute will have two defaults for the two commonly used polynomials
 
-> Solution: Add a new **Split Key Polynomial** attribute. The attribute will have two defaults for the two commonly used polynomials
-
-2.  Problem: Missing Links for referencing the different split portions of keys
-
-> Solution: Add two New Link Types to handle references to the split portions of the keys
+2.  Problem: Missing Links for referencing the different split portions of keys<br>Solution: Add two New Link Types to handle references to the split portions of the keys
 
 - **Split Key Base**
 
 - **Joined Split Key Parts**
 
-3.  Problem: Missing attributes to describe split keys
-
-> Solution: Add the missing attributes:
+3.  Problem: Missing attributes to describe split keys<br>Solution: Add the missing attributes:
 
 - **Split Key Parts**
 
