@@ -37,7 +37,7 @@
 
 ### Deactivate Spec Delta
 
-- Tony C walked the TC though the Spec Delta for Deactivate. (See <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=68070>)
+- Tony C walked the TC though the Spec Delta for Deactivate. [Deactivate Spec Delta](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=68070&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - No comments or concerns were raised by the TC on this proposal.
 
 **Motion to include the Deactivate Spec Delta in the next KMIP 3.0 working draft.**
@@ -46,7 +46,7 @@
 
 ## KMIP Summit 2021 Planning
 
-- Tony C presented the options for the KMIP Summit format that Judy F and he put together based on all the suggestions provided. (See <https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=68104>
+- Tony C presented the options for the KMIP Summit format that Judy F and he put together based on all the suggestions provided. [KMIP TC 2021 Virtual F2F Meeting Format V2](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=68104&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Some discussion about whether on how much content and thus time is planned. Tony C noted that we have not made a call for Summit presentations yet so we actually don't know how much content will be provided. We want to decide on the format and the dates for the Summit and use that as a deadline for soliciting proposals.
 - Tony C asked if the TC wanted to vote today on the summit options or put it to a ballot. The ballot option was the preference. Tony C will get the ballot posted this week, but will run it through the first week of January to avoid folks missing it over the holidays.
 
