@@ -27,7 +27,7 @@
 - Chuck asked if the link or name reference would take precedent. Discussion followed summarizing that a link can now be to a name instead of a uuid and as they were acting independently, there was no need to specify precedence.
 - There were no other questions or comments about the proposal.
 
-**`Motion to accept the spec delta as proposed by Tim H for Name Lifecycle for inclusion in version 3.0 of the Spec`**
+**Motion to accept the spec delta as proposed by Tim H for Name Lifecycle for inclusion in version 3.0 of the Spec**
 
 - Tim C moves, Greg seconds. No objections, abstentions, or comments. Motion approved.
 
@@ -36,7 +36,7 @@
 - Tim H reviewed the proposed spec delta for Grouping Objects.
 - There were no questions or comments about the proposal.
 
-**`Motion to accept the spec delta as proposed by Tim H for Grouping Objects for inclusion in version 3.0 of the Spec`**
+**Motion to accept the spec delta as proposed by Tim H for Grouping Objects for inclusion in version 3.0 of the Spec**
 
 - Tim H moves, Tim C seconds. No objections, abstentions, or comments. Motion approved.
 
