@@ -26,7 +26,7 @@
 - Tim C reviewed the proposed spec delta for Client Authentication.
 - There were no questions or comments about the proposal.
 
-**`Motion to accept the spec delta as proposed by Tim C for Client Authentication for inclusion in version 3.0 of the Spec`**
+**Motion to accept the spec delta as proposed by Tim C for Client Authentication for inclusion in version 3.0 of the Spec**
 
 - Bruce moves, Tim C seconds. No objections, abstentions, or comments. Motion approved.
 
@@ -35,7 +35,7 @@
 - Tim H forgot to add the operations to create credentials and users to his original proposal.
 - There were no questions or comments about the proposed updates.
 
-` `**`Motion to accept the updates to the previous spec delta as proposed by Tim H for User Credential for inclusion in version 3.0 of the Spec`**
+**Motion to accept the updates to the previous spec delta as proposed by Tim H for User Credential for inclusion in version 3.0 of the Spec**
 
 - Tim C moves, Greg seconds. No objections, abstentions, or comments. Motion approved.
 
@@ -51,7 +51,7 @@
 - Tony C reviewed his presentation on including a deactivate operation.
 - There was general agreement on adding the deactivate operation. Bruce brought up an option of using a revoke without a reason code.
 
-**`Motion that Tony C continues work on the deactivate operation`**
+**Motion that Tony C continues work on the deactivate operation**
 
 - Tony C moves, Greg and Judy seconds. No objections, abstentions, or comments. Motion approved.
 
@@ -59,8 +59,7 @@
 
 - TCG is looking to use KMIP for the keys for their drives and they are interested in working with the TC. There are conversations happening between TCG and OASIS TC Admin and Legal to address how contributions would be handled.
 
-**`Motion that the the TC is still interested in contributions from TCG`**  
-` `
+**Motion that the the TC is still interested in contributions from TCG**  
 
 - Tim H moves, Tim C seconds. No objections, abstentions, or comments. Motion approved.
 
