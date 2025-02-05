@@ -10,7 +10,7 @@
 - Review/Approve Minutes (June 04, 2020)
 - KMIP Interop - RSA 2021
 - KMIP v2.1
-    - [SoUs](SoUs "wikilink")
+    - SoUs
 - KMIP v3.0
     - Status update (wiki review)
 - New Business
