@@ -32,7 +32,7 @@
 
 - 60 day public review of the KMIP 2.0 Spec and Profiles as Candidate OASIS Standards has concluded with no comments received.
 - TC co-chairs have posted the required email stating this to the appropriate email lists.
-- Today, TC Admin sent out the Call for Consent for making the KMIP 2.0 Spec and Profiles OASIS Standards to the OASIS members. This call closes on October 31, 2019. See <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201910/msg00010.html>
+- Today, TC Admin sent out the Call for Consent for making the KMIP 2.0 Spec and Profiles OASIS Standards to the OASIS members. This call closes on October 31, 2019. See [https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201910/msg00010.html](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=c2d6599a-d6ee-4f67-b9a4-d0a8bd82d013&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ## KMIP 2.1
 
@@ -59,8 +59,8 @@
 
 ## New Business
 
-- Response to Conrado Gouvêa
-  - Tony C has send the response approved at last week's meeting to Conrado Gouvêa. See <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201910/msg00008.html>
+- Response to Conrado GouvÃªa
+  - Tony C has send the response approved at last week's meeting to Conrado GouvÃªa. See [https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201910/msg00008.html](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=9eda1bfd-5b62-4704-a47f-7e378193de8d&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ## Next Meeting
 
