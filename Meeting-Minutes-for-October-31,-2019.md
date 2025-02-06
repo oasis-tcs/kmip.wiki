@@ -33,7 +33,7 @@
 
 ### Spec & Profiles
 
-- Call for Consent for making the KMIP 2.0 Spec and Profiles OASIS Standards to the OASIS members is ongoing. This call will close later this evening (October 31, 2019). See <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201910/msg00010.html>
+- Call for Consent for making the KMIP 2.0 Spec and Profiles OASIS Standards to the OASIS members is ongoing. This call will close later this evening (October 31, 2019). See [https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201910/msg00010.html](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=c2d6599a-d6ee-4f67-b9a4-d0a8bd82d013&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ### Test Cases & Usage Guide
 
