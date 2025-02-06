@@ -34,7 +34,8 @@
 - See [60 day public review announcement](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=775052ec-577b-4a3e-b340-e9519483a86c&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 ## KMIP v1.4 Errata Status (Tony C)
 
-- The KMIP 1.4 Errata document was published on August 16, 2019: <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00010.html>
+- The KMIP 1.4 Errata document was published on August 16, 2019: [KMIP Specification v1.4 Errata 01 from the KMIP TC approved](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=702f9434-10cc-425f-a09b-803b05ba53e5&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+
 
 ## KMIP 2.1
 
@@ -49,7 +50,7 @@
 ### KMIP 2.1 Proposal List (Tony C)
 
 - Tony C asked all authors to review the KMIP 2.1 wiki (https://wiki.oasis-open.org/kmip/2.1) and make the appropriate updates to the dates by which they plan to have a proposal ready to review by the TC.
-- Anthony B sent proposed Usage Guide text regarding Key Server Multi-Master Replication to the reflector (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00012.html). Mark J has provided comments on the text to the reflector. Tony C suggested the TC take the week to review this usage text and we will discuss at next week's call.
+- Anthony B sent proposed Usage Guide text regarding Key Server Multi-Master Replication to the reflector [Distributed Key Management Systems Usage Guide text (Thread)](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=c17865b2-f948-4c16-a5b3-c8e8a586c73c&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c). Mark J has provided comments on the text to the reflector. Tony C suggested the TC take the week to review this usage text and we will discuss at next week's call.
 
 ## KMIP Interop 2020
 
