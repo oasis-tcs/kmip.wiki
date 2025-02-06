@@ -15,7 +15,7 @@
 - KMIP Interop 2020
 - New Business
   - Response to Comment (Chuck W)
-  - Response to Conrado Gouvêa
+  - Response to Conrado GouvÃªa
 - Next Meeting
 - Call for Additional Attendees
 - Adjourn Meeting
@@ -31,8 +31,7 @@
 ## KMIP 2.0 Status (Tony C)
 
 - 60 day public review of the KMIP 2.0 Spec and Profiles as Candidate OASIS Standards has commenced. It will end on 15 October 2019.
-- See <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00008.html>
-
+- See [60 day public review announcement](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=775052ec-577b-4a3e-b340-e9519483a86c&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 ## KMIP v1.4 Errata Status (Tony C)
 
 - The KMIP 1.4 Errata document was published on August 16, 2019: <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201908/msg00010.html>
@@ -61,7 +60,7 @@
 
 - Tony C provided comments back to Chuck W on the aft response on why TTLV encodings are no longer included in the Test Cases. Chuck was fine with sharing those comments with the TC. So Tony will post his email to the reflector and we will review this at next week's TC meeting.
 
-- Tony C is crafting a subsequent response to Conrado Gouvêa (Kryptus) latest query on KMIP 1.4 related to the MAC/sign key wrapping option.
+- Tony C is crafting a subsequent response to Conrado GouvÃªa (Kryptus) latest query on KMIP 1.4 related to the MAC/sign key wrapping option.
 
 ## Next Meeting
 
