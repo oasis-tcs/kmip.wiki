@@ -58,7 +58,7 @@
 
 ### Proposal: Ping
 
-- Tim C walked the TC through the proposal for new Ping KMIP operation that he posted to the OASIS site earlier today -- See [https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66102])https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66102&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- Tim C walked the TC through the proposal for new Ping KMIP operation that he posted to the OASIS site earlier today -- See [https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66102](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66102&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Mark J felt that the Discover operation, which many vendors use for 'ping' purposes, could be enhanced and it’s up to the server as to whether to audit it or not. Mark thinks introducing a new operation will make it more complex for clients.
 - Tim H read the proposal and Mark J's comments on the reflector and felt this focused Ping operation did have merits, since Discover was not intended for this purpose.
 - Jerry S said we could just cover this in the usage guide and not change the spec.
