@@ -36,12 +36,12 @@
 
 ## KMIP 2.1 (Tony C)
 
-- KMIP 2.1 document editors should use the starter documents (https://www.oasis-open.org/apps/org/workgroup/kmip/message.php/201905/msg00006.html) provided by TC Admin to create the KMIP 2.1 version of their documents.
+- KMIP 2.1 document editors should use the starter documents [Four Starter Documents: Version 2.1 of KMIP Specification, KMIP Profiles, KMIP Test Cases, and KMIP Usage Guide](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=d07126a0-973d-4dcd-b85a-aeb537ee5e3b&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c) provided by TC Admin to create the KMIP 2.1 version of their documents.
 - Tony C asked the TC members responsible for KMIP 2.1 proposals to start putting together the spec deltas and supporting materials so that we can start reviewing these proposals at upcoming TC meetings.
 
 ## KMIP 1.4 Errata (Tony C)
 
-- Tony posted two updates to the KMIP 1.4 Errata this week. WD02 (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65359) includes some minor updates to WD01 including a summary list of changes and corrected links. WD03 (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65366) with addressed another typo.
+- Tony posted two updates to the KMIP 1.4 Errata this week. [KMIP Specification v1.4 Errata 1 WD02](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65359&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)  includes some minor updates to WD01 including a summary list of changes and corrected links. [KMIP Specification v1.4 Errata 1 WD03](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65366&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) which addressed another typo.
 - TC briefly discussed the errata and the changes in these two WDs.
 - TC decided to give members time to review the errata and deferred a vote to move the Errata forward until next week's TC meeting.
 - Tony C still needs to prepare and send the TC response to Alexis Abel
