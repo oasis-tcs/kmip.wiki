@@ -40,12 +40,12 @@
 
 ## KMIP 1.4 Errata (Tony C)
 
-- The TC was given the week to review the KMIP 1.4 errata that Tony C posted last week (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65366).
+- The TC was given the week to review the KMIP 1.4 errata that Tony C posted last week [KMIP Specification V1.4 Errata 1 WD03](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65366&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c).
 - Tony C asked if any TC member had comments on the errata. No comments were raised.
 - Since there are no comments, the Errata can now move into a public review stage.
 - Tony C still needs to prepare and send the TC response to Alexis Abel
 
-**Motion that the TC approves KMIP Specification V1.4 Errata 1 WD03 located at <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65366/kmip-spec-v1.4-errata01-wd03.docx> as an Errata Draft to the KMIP Specification V1.4 OASIS Standard approved on 22nd November 2017 and confirms that the errata corrections do not constitute Substantive Changes to the Standard. Further move that the TC approves submitting the noted errata for a 15 day public review.**
+**Motion that the TC approves KMIP Specification V1.4 Errata 1 WD03 located at [https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65366/kmip-spec-v1.4-errata01-wd03.docx](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65366&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) as an Errata Draft to the KMIP Specification V1.4 OASIS Standard approved on 22nd November 2017 and confirms that the errata corrections do not constitute Substantive Changes to the Standard. Further move that the TC approves submitting the noted errata for a 15 day public review.**
 
 - Tim C moves, Chuck W seconds, No objections, abstentions, or comments. Motion approved
 
