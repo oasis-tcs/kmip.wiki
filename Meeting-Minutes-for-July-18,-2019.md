@@ -29,15 +29,15 @@
 
 ## KMIP 2.0 (Tony C)
 
-- CryptSoft (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65609), P6R (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65613) and Semper Fortis (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65652) have all posted KMIP 2.0 [SoUs](SoUs to the OASIS site. So the TC now has the minimum three [SoUs](SoUs from companies that participated in the RSA 2019 Interop event to progress the KMIP 2.0 Specification and Profiles documents along the OASIS Standards track.
+- [CryptSoft](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65609&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c), [P6R](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65613&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [Semper Fortis](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65652&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) have all posted KMIP 2.0 [SoUs](SoUs to the OASIS site. So the TC now has the minimum three [SoUs](SoUs from companies that participated in the RSA 2019 Interop event to progress the KMIP 2.0 Specification and Profiles documents along the OASIS Standards track.
 
-**Motion for the TC to approve the KMIP 2.0 SoUs submitted by [CryptSoft](CryptSoft, P6R and Semper Fortis.**
+**Motion for the TC to approve the KMIP 2.0 SoUs submitted by CryptSoft, P6R and Semper Fortis.**
 
 - Greg S moves, Chuck W seconds. No objections, abstentions, or comments. KMIP SoUs submitted by [CryptSoft](CryptSoft, P6R and Semper Fortis are approved.
 
 - The next step is for the TC to make a motion to request that TC Admin to setup a special majority vote for progressing the KMIP 2.0 Specification and Profiles documents to an OASIS Standard vote.
 
-**Motion to approve the KMIP TC Co-Chairs requesting that TC Administration hold a Special Majority Vote to approve submitting KMIP Specification v2.0 (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65550/kmip-spec-v2.0-cs01.html) and KMIP Profiles v2.0 (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65551/kmip-profiles-v2.0-cs01.html) Committee Specifications as Candidate OASIS Standards.**
+**Motion to approve the KMIP TC Co-Chairs requesting that TC Administration hold a Special Majority Vote to approve submitting [KMIP Specification v2.0](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65550&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [KMIP Profiles v2.0](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65551&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) Committee Specifications as Candidate OASIS Standards.**
 
 - Chuck W moves, Tim C seconds. No objections, abstentions, or comments. Motion approved.
 
@@ -46,8 +46,7 @@
 - The TC co-chairs sent the required email to the reflector to indicate that no comments were received on the KMIP 1.4 Errata document during the public review.
 - The TC now has to vote to approve the KMIP 1.4 Errata.
 
-**Motion that the TC approve KMIP Specification v1.4 Errata 1 contained in <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65530/kmip-spec-v1.4-errata01-csprd01.html> as an Approved Errata and make it available with the KMIP Specification 1.4 OASIS Standard.**
-
+**Motion that the TC approve [KMIP Specification v1.4 Errata 1 contained in [https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65530/kmip-spec-v1.4-errata01-csprd01.html](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65530&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) as an Approved Errata and make it available with the KMIP Specification 1.4 OASIS Standard.**
 - Jerry S moves, Mark J seconds. No objections, abstentions, or comments. Motion approved.
 
 ## KMIP 2.1
