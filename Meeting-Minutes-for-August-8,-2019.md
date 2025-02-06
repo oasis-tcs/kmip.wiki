@@ -14,7 +14,7 @@
   - Review wiki
 - New Business
   - Response to comment (Chuck W)
-  - Response to Conrado Gouvêa
+  - Response to Conrado GouvÃªa
 - Next Meeting
 - Call for Additional Attendees
 - Adjourn Meeting
@@ -41,7 +41,7 @@
 
 ### KMIP 2.1 Spec (Tony C)
 
-- Tony C published the first working draft of the KMIP 2.1 Specification to the OASIS site last week (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65696)
+- Tony C published the first working draft of the KMIP 2.1 Specification to the OASIS site last week [KMIP Specification v2.1 WD01](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65696&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Tony C is now in the process of rolling in the changes from the approved KMIP 2.1 proposals into the next WD of the KMIP 2.1 Spec.
 
@@ -57,7 +57,7 @@
 
 - Chuck W forwarded a draft response on why TTLV encodings are no longer included in the Test Cases to Tony C for review and distribution to the reflector.
 
-- Tony C still needs to craft the subsequent response to Conrado Gouvêa (Kryptus) latest query on KMIP 1.4 related to the MAC/sign key wrapping option.
+- Tony C still needs to craft the subsequent response to Conrado GouvÃªa (Kryptus) latest query on KMIP 1.4 related to the MAC/sign key wrapping option.
 
 - Interop for RSA 2020 Status
   - Tony C is working on the timeline and process documents for the Interop and expects to have these distribute in another week or so.
