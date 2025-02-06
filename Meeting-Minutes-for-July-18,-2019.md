@@ -52,10 +52,10 @@
 ## KMIP 2.1
 
 - TC revisited the four proposal that Bruce R presented at last week's TC meeting.
-  - Rights for Object Groups (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65607/latest/kmip-spec-v2.0-wd09-QueryDefaultsObjectTypes.pdf)
-  - Query Defaults (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65607/latest/kmip-spec-v2.0-wd09-QueryDefaultsObjectTypes.pdf)
-  - Query Defaults - Object Groups (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65606/latest/kmip-spec-v2.0-wd09-QueryDefaultsObjectGroups.pdf)
-  - Set Defaults (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65608/latest/kmip-spec-v2.0-wd09-SetDefaults.pdf)
+  - [Rights for Object Groups](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65607&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+  - [Query Defaults](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65607&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+  - [Query Defaults - Object Groups](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65606&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+  - [Set Defaults](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65608&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - No additional comments on the proposals were raised so the TC agreed to move to accept these proposals.
 
 **Motion to approve the Rights for Object Groups, Query Defaults, Query Defaults-Object Groups and Set Defaults changes and include these changes in the KMIP 2.1 Specification.**
