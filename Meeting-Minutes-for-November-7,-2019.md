@@ -34,26 +34,26 @@
 
 ### Spec & Profiles
 
-- The KMIP 2.0 Spec and KMIP 2.0 Profiles have been approved as OASIS standards. The Call for Consent for making the KMIP 2.0 Spec and Profiles OASIS Standards completed with 15 affirmative consents and no objections. TC Admin to send the final member notification email. See the OASIS email (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00003.html) for additional detail.
+- The KMIP 2.0 Spec and KMIP 2.0 Profiles have been approved as OASIS standards. The Call for Consent for making the KMIP 2.0 Spec and Profiles OASIS Standards completed with 15 affirmative consents and no objections. TC Admin to send the final member notification email. See the OASIS email [https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00003.html](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=02d67b24-0779-49bf-8c38-606c807b30d8&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c) for additional detail.
 
-- **NOTE** the OASIS email announcement for the KMIP 2.0 Specification and KMIP 2.0 Profiles was sent to the reflector about a half-hour after the weekly TC call concluded. Please see <https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00014.html>
+- **NOTE** the OASIS email announcement for the KMIP 2.0 Specification and KMIP 2.0 Profiles was sent to the reflector about a half-hour after the weekly TC call concluded. Please see [https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00014.html](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=93cdcd6c-26d1-48bc-afbc-973a6c8e6a78&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ### Test Cases & Usage Guide
 
-- The KMIP 2.0 Test Cases and KMIP 2.0 Usage Guide documents have been published as Committee Notes. See the OASIS announcement email (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00007.html) for the links to the published documents.
+- The KMIP 2.0 Test Cases and KMIP 2.0 Usage Guide documents have been published as Committee Notes. See the OASIS announcement email [https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00007.html](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=d5b4e587-9d59-4df2-8857-19e088d5e18e&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c) for the links to the published documents.
 
 ## KMIP 2.1
 
 ### Name Domain Definition (Tony C)
 
-- Tony C sent an email to the reflector which contained both his and Chuck W definitions (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00009.html)
-- Tim H commented on the reflector and suggested an alternative approach where we would not include a new definition in the Spec and that any instances which refer to a key domain be changes to key server. The Spec itself can remain silent on how multi-tenancy is implemented in KMIP servers (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00010.html)
+- Tony C sent an email to the reflector which contained both his and Chuck W definitions [https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00009.html](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=cec71a83-be07-4a8a-a67c-47c74b4d21a7&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- Tim H commented on the reflector and suggested an alternative approach where we would not include a new definition in the Spec and that any instances which refer to a key domain be changes to key server. The Spec itself can remain silent on how multi-tenancy is implemented in KMIP servers [https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201911/msg00010.html](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=cec71a83-be07-4a8a-a67c-47c74b4d21a7&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - Tony C noted at that last F2F there was a desired to discuss some aspects of multi-tenancy in addition to clarifying the name domain. Tim H suggested that this discussion may be better for the Usage Guide. Judy F concurred. The simple multi-tenancy definition in Tim H's email can be used as a start of the new Usage Guide content.
 - Tony C will amend the Spec Delta to reflect Tim H's suggestion and will review the updates at a future TC meeting.
 
 ### Ping Proposal Spec Deltas (Tim C)
 
-- Tim C walked the TC through the Spec Delta for the Ping proposal that he has posted to the reflector (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66191)
+- Tim C walked the TC through the Spec Delta for the Ping proposal that he has posted to the reflector [https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66191](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66191&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - No questions or concerns were raised by the TC.
 
 **Motion to approve the Ping KMIP Spec deltas and include these changes in the KMIP 2.1 Specification.**
