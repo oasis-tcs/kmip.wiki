@@ -42,7 +42,7 @@
 - Committee Specifications have been published by TCAdmin
   - KMIP 2.0 Spec: <https://docs.oasis-open.org/kmip/kmip-spec/v2.0/cs01/kmip-spec-v2.0-cs01.docx>
 
-- KMIP 2.0 Profiles: <https://docs.oasis-open.org/kmip/kmip-profiles/v2.0/cs01/kmip-profiles-v2.0-cs01.docx>
+  - KMIP 2.0 Profiles: <https://docs.oasis-open.org/kmip/kmip-profiles/v2.0/cs01/kmip-profiles-v2.0-cs01.docx>
 
 - To progress these KMIP 2.0 documents to the OASIS standard level, we need to have at least three Statements of Use (SOU) for KMIP 2.0 from companies that participated in the RSA 2019 Interop event.
 
@@ -50,7 +50,7 @@
 
 - Tony C will reach out to other RSA 2019 Interop participants who were not on today's call
 
-- Tim H posted the CryptSoft SOU to the OASIS site (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65609)and this can be used as an example for other members interested in submitted one.
+- Tim H posted the [CryptSoft SOU](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65609&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) to the OASIS site and this can be used as an example for other members interested in submitted one.
 
 ## KMIP 1.4 Errata (Tony C)
 
@@ -58,18 +58,15 @@
 
 - The TC will need to confirm that no comments were received during the public review and approve the errata with a full majority before the final version can be published.
 
-- Tony C sent the response to Alexis Abel closing out this action item (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201907/msg00000.html)
+- Tony C sent [the response to Alexis Abel](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=0df2e42e-b390-464e-adcb-9e9dd34105a8&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c) closing out this action item 
 
 ## KMIP 2.1
 
 - Bruce R posted the Spec deltas for four of the proposals he gave at the F2F.
-  - Rights for Object Groups (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65607/latest/kmip-spec-v2.0-wd09-QueryDefaultsObjectTypes.pdf)
-
-- Query Defaults (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65607/latest/kmip-spec-v2.0-wd09-QueryDefaultsObjectTypes.pdf)
-
-- Query Defaults - Object Groups (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65606/latest/kmip-spec-v2.0-wd09-QueryDefaultsObjectGroups.pdf)
-
-- Set Defaults (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65608/latest/kmip-spec-v2.0-wd09-SetDefaults.pdf)
+  - [Rights for Object Groups](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65607&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+  - [Query Defaults](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65607&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+  - [Query Defaults - Object Groups](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65606&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+  - [Set Defaults](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65608&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - Bruce R reviewed the Spec deltas with the TC.
 
@@ -87,7 +84,7 @@
 
 - Chuck W is still working on the response to the email asking about why TTLV encodings are no longer included in the Test Cases.
 
-- Judy F noted the email that the OASIS staff sent to the reflector (https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/201907/msg00001.html) requesting that the TC members submit presentation proposal for the Data Protection in Real Time workshop being held in Oxford, UK.
+- Judy F noted the email that the OASIS staff sent to the reflector requesting that the [TC members submit presentation proposal for the Data Protection in Real Time workshop being held in Oxford, UK](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=e7f76f33-7c86-4ab6-b37d-20679947d67f&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c).
 
 - Tony C noted that OASIS folks are starting to plan for the RSA 2020 Interop testing. Please reach out to the OASIS staff if you are interested in participating in the Interop/booth next year (there are few open spaces).
 
