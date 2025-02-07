@@ -56,7 +56,7 @@
 
 ## KMIP 1.4 Errata (Tony C)
 
-- Tony C posted a draft copy of the [KMIP Specification v1.4 Errata 1 WD01](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65252&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) to the OASIS site.
+- Tony C posted a draft copy of [KMIP Specification v1.4 Errata 1 WD01](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65252&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) to the OASIS site.
 
 - The Errata is now with TC Admin to prepare it for publication
 
