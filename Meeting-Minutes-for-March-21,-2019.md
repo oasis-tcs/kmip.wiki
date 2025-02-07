@@ -48,7 +48,7 @@
 
 ### Review Spec Status (Tony C)
 
-- Tony posted new committee spec draft (https://www.oasis-open.org/committees/document.php?document_id=64928&wg_abbrev=kmip) to the OASIS site.
+- Tony posted new committee spec draft [KMIP Specification v2.0 CSD02](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=64928&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) to the OASIS site.
 - Tony C continues to receive additional edits to the Spec so he has one more round of edits to do. He will try to get this out as soon as possible so that the TC can vote next week to move the Spec to public review.
 
 ### Review Profiles & Test Cases Status (Tim H)
