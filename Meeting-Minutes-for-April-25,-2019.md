@@ -39,12 +39,11 @@
 - Tony C noted that TC Admin is preparing the KMIP 2.0 Spec and KMIP 2.0 Profiles documents for Public Review. Tony C hopes that these reviews will commence next week.
 - Brief discussion on whether the KMIP 2.0 Test Cases and KMIP 2.0 Usage Guide documents were ready to progress to Committee Note Drafts. The editors of these documents and the TC members agreed that the documents were ready to progress to the next stage.
 
-**Motion for the TC to approve KMIP Test Cases V2.0 WD02 (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65125) and all associated artifacts (kmip-testcases-v2.0-wd07.zip: <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65000>) packaged together as a Committee Note Draft and designate the .doc version of the test cases as authoritative.**
+**Motion for the TC to approve KMIP Test Cases V2.0 WD02 ([https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65125](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65125&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)) and all associated artifacts (kmip-testcases-v2.0-wd07.zip: [https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65000)](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65000&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)) packaged together as a Committee Note Draft and designate the .doc version of the test cases as authoritative.**
 
 - Tim H moves, Tim C seconds, No objections, abstentions, or comments. Motion approved
 
-**Motion for the TC to approve KMIP Usage Guide V2.0 WD04 (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65167) and all associated artifacts packaged together as a Committee Note Draft and designate the .doc version of the usage guide as authoritative.**
-
+**Motion for the TC to approve KMIP Usage Guide V2.0 WD04 ([https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65167](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65167&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)) and all associated artifacts packaged together as a Committee Note Draft and designate the .doc version of the usage guide as authoritative.**
 - Tim H moves, Tim C seconds, No objections, abstentions, or comments. Motion approved
 
 ## KMIP 2.1
@@ -54,13 +53,11 @@
 - The TC discussed nominations for editors. The existing KMIP 2.0 editors on the call agreed to continue in these roles and several additional TC members offered their services for KMIP 2.1. The following TC members were nominated and accepted the editor roles for the KMIP 2.1 documents.
   - KMIP 2.1 Specification: Tony C & Chuck W
 
-- KMIP 2.1 Profiles: Tim H & Tim C
+  - KMIP 2.1 Profiles: Tim H & Tim C
 
-- KMIP 2.1 Test Cases: Tim H & Tim C
+  - KMIP 2.1 Test Cases: Tim H & Tim C<br>**Note:**Â Â MarkÂ JÂ whoÂ wasÂ aÂ KMIPÂ 2.0Â co-editorÂ ofÂ theÂ TestÂ CasesÂ wasÂ notÂ onÂ call.Â Â TheÂ TCÂ willÂ checkÂ toÂ seeÂ ifÂ heÂ wishesÂ toÂ continueÂ asÂ co-editorÂ andÂ canÂ nominateÂ himÂ atÂ aÂ futureÂ meeting.
 
-`  . Note:  Mark J who was a KMIP 2.0 co-editor of the Test Cases was not on call.  The TC will check to see if he wishes to continue as co-editor and can      nominate him at a future meeting.`
-
-- KMIP 2.1 Usage Guides Judy F & Jeff B
+  - KMIP 2.1 Usage Guides Judy F & Jeff B
 
 **Motion to elect the nominated TC members noted above as the co-editors of the KMIP 2.1 documents**
 
