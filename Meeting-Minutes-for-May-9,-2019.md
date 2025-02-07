@@ -48,7 +48,7 @@
 
 ## KMIP 2.1 (Tony C)
 
-- TC Admin has provided the starter documents for the KMIP 2.1 documents (https://www.oasis-open.org/apps/org/workgroup/kmip/message.php/201905/msg00006.html)
+- TC Admin has provided the starter documents for the KMIP 2.1 documents. See [Four Starter Documents: Version 2.1 of KMIP Specification, KMIP Profiles, KMIP Test Cases, and KMIP Usage Guide](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2281&MessageKey=d07126a0-973d-4dcd-b85a-aeb537ee5e3b&CommunityKey=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 - If KMIP document editors did not receive the email from Paul Knight and/or can't access it on the reflector please let Judy F know and she will forward on the email.
 
@@ -56,7 +56,7 @@
 
 ## KMIP 1.4 Errata (Tony C)
 
-- Tony C posted a draft copy of the KMIP 1.4 Errata to the OASIS site (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=65252)
+- Tony C posted a draft copy of the [KMIP Specification v1.4 Errata 1 WD01](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65252&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) to the OASIS site.
 
 - The Errata is now with TC Admin to prepare it for publication
 
