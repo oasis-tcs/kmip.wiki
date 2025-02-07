@@ -33,24 +33,26 @@
 
 ### Review Spec Status (Tony C)
 
-- Tony C posted an updated Committee Draft of the KMIP 2.0 Spec to the OASIS Site (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65108/latest/kmip-spec-v2.0-wd09.docx)
+- Tony C posted an updated Committee Draft of the KMIP 2.0 Spec to the OASIS Site
+  - [KMIP Specification v2.0 WD09](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65108&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+  - [KMIP Specification v2.0 WD09 Tracked Changes](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65109&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - In this revision Tony C has incorporated all the comments from the F2F and those he has received via the reflector/email and added the list of participants.
 
 ### Review Profiles & Test Cases Status (Tim H)
 
-- Tim H posted a new version of the Profiles document (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65124/latest/kmip-profiles-v2.0-wd06.docx) and the Test Cases document (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65125/latest/kmip-testcases-v2.0-wd02.docx) which incorporates the list of participants.
+- Tim H posted a new version of the [Profiles](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65124&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)  document and the [Test Cases](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65125&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) document which incorporates the list of participants.
 
 ### Review Usage Guide (Judy F)
 
-- Judy F posted WD02 of the UG to the OASIS site (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65063/latest/kmip-ug-v2.0-wd02clean.docx). This update incorporates comments from her review and the F2F, reorganized the UG to align it with the KMIP 2.0 Spec and incorporates the new UG text developed during the F2F meeting
+- Judy F posted [WD02 of the UG](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65063&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) to the OASIS site. This update incorporates comments from her review and the F2F, reorganized the UG to align it with the KMIP 2.0 Spec and incorporates the new UG text developed during the F2F meeting
 - Judy F thanked Tim H for reviewing this latest WD and posted some additional changes to the reflector today.
-- Judy F will incorporate Tim H's comments and the list of particihttps://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65124/latest/kmip-profiles-v2.0-wd06.docx) pants and post a new WG by the next TC meeting.
+- Judy F will incorporate Tim H's comments and the list of participants and post a new WD by the next TC meeting.
 
-**Motion for the TC to approve KMIP Specification V2.0 WD09 (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65108) and all associated artifacts packaged together as a Committee Specification Draft and designate the .doc version of the specification as authoritative. Further, move that the TC approve this Committee Specification Draft for 30 days public review.**
+**Motion for the TC to approve KMIP Specification V2.0 WD09 [(https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65108)]((https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65108&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)) and all associated artifacts packaged together as a Committee Specification Draft and designate the .doc version of the specification as authoritative. Further, move that the TC approve this Committee Specification Draft for 30 days public review.**
 
 - Tim H moves, Chuck W seconds, No objections, abstentions, or comments. Motion approved
 
-**Motion for the TC to approve KMIP Profiles V2.0 WD06 (https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65124) and all associated artifacts (kmip-profiles-v2.0-wd07.zip: <https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/64999>) packaged together as a Committee Specification Draft and designate the .doc version of the specification as authoritative. Further, move that the TC approve this Committee Specification Draft for 30 days public review.**
+**Motion for the TC to approve KMIP Profiles V2.0 WD06 ([https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/65124](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=65124&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)) and all associated artifacts (kmip-profiles-v2.0-wd07.zip: [https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/64999](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=64999&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)) packaged together as a Committee Specification Draft and designate the .doc version of the specification as authoritative. Further, move that the TC approve this Committee Specification Draft for 30 days public review.**
 
 - Tim H moves, Chuck W seconds, No objections, abstentions, or comments. Motion approved
 
