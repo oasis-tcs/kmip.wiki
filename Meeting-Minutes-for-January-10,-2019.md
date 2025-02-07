@@ -12,7 +12,7 @@
 - KMIP 2.0
   - Spec, Profiles & Test Cases (Tony C)
   - Usage Guide (Judy F)
-- List comment from Conrado Gouvêa
+- List comment from Conrado GouvÃªa
 - List discussion from Alexis Abell
 - Face to Face TC meeting in Feb 2019 (Bay Area, CA)
 - New Business
@@ -39,7 +39,7 @@
 
 - Requests to formally move the KMIP 2.0 Spec and Profiles documents to the Committee Specification Draft state and KMIP 2.0 Test Case document to the Committee Note Draft state have been submitted to TC Admin.
 - Tony C has a list of some changes to the Spec which will need to be added prior to the public review.
-- Tim H has posted new zip files for Test Cases (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=64504) and Profiles (https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=64505) in preparation of the Interop event.
+- Tim H has posted new zip files for [Test Cases](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=64504&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) and [Profiles](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=64505&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) in preparation of the Interop event.
 - Tim H thanked Mark J for all his feedback to the Test Cases & Profiles over the past few weeks
 - Tim H noted that the Profiles and Test Case documents will also need modifications prior to public review. He also noted that there is normally other changes that come to light during the Interop events which will also need to be captured.
 
@@ -48,7 +48,7 @@
 - Judy F is still awaiting Usage Guide content -- Please see KMIP TC Wiki for outstanding UG actions.
 - Tim H reiterated the suggestion that if Judy F doesn't receive significant contributions to the UG prior to the F2F in February that the TC should set aside a portion of the F2F to this activity so that we can close out KMIP 2.0.
 
-## List comment from Conrado Gouvêa
+## List comment from Conrado GouvÃªa
 
 - Still no response to Tim H's response has been received. TC agreed to remove this topic from the agenda. Tony C will add the changes Tim H had suggested in the response to the list that the TC will consider prior to closing on KMIP 2.0.
 
