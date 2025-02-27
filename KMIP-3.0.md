@@ -4,8 +4,8 @@
 KMIP v3.0 Specification & Profiles (Normative documents) are currently at Working Draft Stage.
 
 WD Link Location
-- [KMIP Specification V3.0 WD14](https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/70069/kmip-spec-v3.0-wd14(Markup)-GS.docx)
-- [KMIP Profiles V3.0 WD03](https://www.oasis-open.org/apps/org/workgroup/kmip/download.php/70068/kmip-profiles-v3.0-wd03.docx)
+- [KMIP Specification V3.0 WD19](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72579&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- [KMIP Profiles V3.0 WD07](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72588&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 ### Agreement
 
