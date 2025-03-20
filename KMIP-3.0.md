@@ -37,7 +37,7 @@ The KMIP TC will test v3.0 functionality at TBA.
 ###  Pending Proposals
 | Topic | Actions | Spec | Profile | Test Cases | Usage Guide | Who | Open/Closed | Due Date | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Other System Objects](https://www.oasis-open.org/apps/org/workgroup/kmip/document.php?document_id=66739) | More detailed proposals are needed | Y | TBA | TBA | TBA | Tim H | Open | TBA | Spec delta approved 17-Dec-2020; spec update included in |
+| [Other System Objects](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66739&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) | More detailed proposals are needed | Y | TBA | TBA | TBA | Tim H | Open | TBA | Spec delta approved 17-Dec-2020; spec update included in |
 | LMS Signature Proposal | Proposal required - Standardized algorithm from NIST SP 800-208 Recommendation for Stateful Hash-Based Signature Schemes. proposal & test case required | TBA | TBA | TBA | TBA | ??? | Open | TBA | Noted in meeting of 12-Jan-2023 |
 | XMSS Signature Proposal | Proposal required - Standardized algorithm from NIST SP 800-208 Recommendation for Stateful Hash-Based Signature Schemes. Specifically because XMSS is already defined as a cryptographic identifier in KMIP 2.0 - proposal & test case required | TBA | TBA | TBA | TBA | ??? | Open | TBA | Noted in meeting of 12-Jan-2023 |
 | Hash then Sign Proposal | Members report that this is contained in NCCoE PQC Migration project analysis document and expects work to be at a point in early Feb for this to be shared with the TC | TBA | TBA | TBA | TBA | ??? | Open | TBA | Noted in meeting of 12-Jan-2023 |
