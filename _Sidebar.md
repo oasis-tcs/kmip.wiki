@@ -24,7 +24,7 @@
 
 # TC Meetings
 
-[Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
+[Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings)
 
 ### Latest Meetings
 
