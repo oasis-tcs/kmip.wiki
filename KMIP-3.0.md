@@ -36,7 +36,7 @@ The KMIP TC will test v3.0 functionality at TBA.
 
 #### Key to Usage Guide
 **Req** = Required <br>
-**Prov** = Provided <b>
+**Prov** = Provided <br>
 **Comp** = Complete
 
 ###  Pending Proposals
