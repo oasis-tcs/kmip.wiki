@@ -35,7 +35,7 @@ The KMIP TC will test v3.0 functionality at TBA.
 | [NIST PQC Identifiers](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71594&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) | Adding Cryptographic Algorithm Identifiers for NIST PQC FIPS-203, FIPS-204, and FIPS-205 | Comp | Comp | Comp | Req | Tim C | Closed | 14-Dec-2023 | Proposal approved [14-Dec-2023](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-December-14,-2023) - Applied in [KMIP Spec V3.0 WD16](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72162&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)  |
 
 #### Key to Spec, Profile, Test Cases and Usage Guide
-**Base** = Topic affects ab Base Profile <br>
+**Base** = Topic affects a Base Profile <br>
 **Req** = Required <br>
 **Prov** = Provided <br>
 **Comp** = Complete
