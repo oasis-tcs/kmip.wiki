@@ -1,0 +1,25 @@
+Voter Eligibility Requirements
+- Voting Members who are absent from two consecutive [Meetings](https://www.oasis-open.org/policies-guidelines/oasis-defined-terms-2018-05-22#dMeeting) of the TC (as recorded in the minutes) lose their voting rights at the end of the second Meeting missed.
+- Members who lack voting rights shall gain voting rights at the close of the second consecutive Meeting of the TC that they attend.  
+
+| | Bartell, Jeff (Individual) | Chevalier, Tim (NetApp) | Cox, Tony (TC Logic) | Furlong, Judith (Dell) | Gaikwad, Deepak (Dell) | Hudson, Tim (Cryptsoft) | Marshall, Scott (Cryptsoft) | Rich, Bruce (Cryptsoft) | Scott, Greg (Cryptsoft) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Eligible | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| March 27, 2025 | X | X | X | X | X | X | X | X | X |
+| March 13, 2025 | X | X | X | X | X | X | X | X | X |
+| February 27, 2025 | | X | X | X | X | X | X | X | X |
+| February 13, 2025 | X | X | X | X | X | X | X | X | X |
+| January 16, 2025 | X | X | X | X | X | X | X | X | X |
+| December 12,2024 | X | X | X | X | X | X | X | X | X |
+| November 14,2024 |  | X |  | X | X | X | X | X | X |
+| October 17,2024 |  | X | X | X | X | X | X | X | X |
+| September 5,2024 | X | X | X | X | X | X | X | X | X |
+| August 22,2024 | X | X | X | X |  | X | X |  | X |
+| August 8,2024 | X | X | X | X | X | X | X |  | X |
+| July 25,2024 | X | X | X | X | X | X | X | X | 
+| July 11,2024 | X | X | X | X | X |  | X | X | X |
+| July 27,2024 | X | X | X | X |  | X | X |  | X |
+| May 16,2024 | X | X | X | X |  |  | X | X | X |
+| April 18,2024 | X | X | X | X | X | X | X | X | X |
+| March 21,2024 | X | X | X | X | X |  | X | X | X |
+| March 7,2024 |  | X | X | X | X | X | X | X | X |
