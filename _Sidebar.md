@@ -26,6 +26,8 @@
 
 [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings)
 
+[Attendance](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Attendance)
+
 ### Latest Meetings
 
 [March 13, 2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-13,-2025)
