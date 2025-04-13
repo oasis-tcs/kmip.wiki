@@ -41,7 +41,7 @@ The KMIP TC will test v3.0 functionality at TBA.
 **Comp** = Complete
 
 ###  Pending Proposals
-| Topic | Actions | Spec | Profile | Test Cases | Usage Guide | Who | Open/Closed | Due Date | Status |
+| Topic | Actions | Spec | Profile | Test Cases | Usage Guide | Who | Open/ Closed | Due Date | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Other System Objects](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66739&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) | More detailed proposals are needed | Y | TBA | TBA | TBA | Tim H | Open | TBA | Spec delta approved 17-Dec-2020; spec update included in |
 | LMS Signature Proposal | Proposal required - Standardized algorithm from NIST SP 800-208 Recommendation for Stateful Hash-Based Signature Schemes. proposal & test case required | TBA | TBA | TBA | TBA | ??? | Open | TBA | Noted in meeting of 12-Jan-2023 |
@@ -54,5 +54,5 @@ The KMIP TC will test v3.0 functionality at TBA.
 | 1 | Cryptographic Usage Mask | Public Comment picked up and repeated to KMIP TC List [Email comment re cryptographic usage mask after key revocation](https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/202210/msg00006.html)  | Draft proposal to address issues across versions/documents  | Tim H | TBA | TBA | TBA | TBA |
 
 ### Previously Proposed Topics 
-| Topic | Actions | Spec | Profile | Test Cases | Usage Guide | Who | Open/Closed | Due Date | Status |
+| Topic | Actions | Spec | Profile | Test Cases | Usage Guide | Who | Open/ Closed | Due Date | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
