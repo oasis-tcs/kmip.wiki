@@ -20,9 +20,9 @@ The KMIP TC will test v3.1 functionality at TBA.
 ###  Work Items deferred from KMIP 3.0
 | Topic | Actions | Spec | Profile | Test Cases | Usage Guide | Who | Open / Closed | Due Date | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Other System Objects](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66739&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) | More detailed proposals are needed | Y | TBA | TBA | TBA | Tim H | Open | TBA | Spec delta approved 17-Dec-2020; spec update included in |
-| LMS Signature Proposal | Proposal required - Standardized algorithm from NIST SP 800-208 Recommendation for Stateful Hash-Based Signature Schemes. proposal & test case required | TBA | TBA | TBA | TBA | ??? | Open | TBA | Noted in meeting of 12-Jan-2023 |
-| XMSS Signature Proposal | Proposal required - Standardized algorithm from NIST SP 800-208 Recommendation for Stateful Hash-Based Signature Schemes. Specifically because XMSS is already defined as a cryptographic identifier in KMIP 2.0 - proposal & test case required | TBA | TBA | TBA | TBA | ??? | Open | TBA | Noted in meeting of 12-Jan-2023 |
+| [Other System Objects](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=66739&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) | More detailed proposals are needed | Y | TBA | TBA | TBA | Tim H | Open | TBA | Moved to KMIP 3.1 worklist - Refer to KMIP TC Meeting of [March 27, 2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-27,-2025) |
+| LMS Signature Proposal | Proposal required - Standardized algorithm from NIST SP 800-208 Recommendation for Stateful Hash-Based Signature Schemes. proposal & test case required | TBA | TBA | TBA | TBA | ??? | Open | TBA | Noted in meeting of 12-Jan-2023 - Moved to KMIP 3.1 worklist - Refer to KMIP TC Meeting of [March 27, 2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-27,-2025) |
+| XMSS Signature Proposal | Proposal required - Standardized algorithm from NIST SP 800-208 Recommendation for Stateful Hash-Based Signature Schemes. Specifically because XMSS is already defined as a cryptographic identifier in KMIP 2.0 - proposal & test case required | TBA | TBA | TBA | TBA | ??? | Open | TBA | Noted in meeting of 12-Jan-2023 - Moved to KMIP 3.1 worklist - Refer to KMIP TC Meeting of [March 27, 2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-27,-2025) |
 
 #### Key to Spec, Profile, Test Cases and Usage Guide
 **Base** = Topic affects a Base Profile <br>
