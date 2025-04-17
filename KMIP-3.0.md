@@ -51,7 +51,7 @@ The KMIP TC will test v3.0 functionality at TBA.
 ### Items from public comments not captured elsewhere that need to be reviewed and managed to resolution
 | No | Issue Title | Description | Proposed Actions | Who | Date(s) Approved | Links to Ballots and/or Minutes where approved | Added to Which Document by Editor(s) | Content reviewed by whom during committee review/Date |
 | :--- |:--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Cryptographic Usage Mask | Public Comment picked up and repeated to KMIP TC List [Email comment re cryptographic usage mask after key revocation](https://www.oasis-open.org/apps/org/workgroup/kmip/email/archives/202210/msg00006.html)  | Draft proposal to address issues across versions/documents  | Tim H | TBA | TBA | TBA | TBA |
+| 1 | Cryptographic Usage Mask | Public Comment picked up and repeated to KMIP TC List [Email comment re cryptographic usage mask after key revocation](https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=4675&MessageKey=7fddced0-fe69-4fce-9a83-e313b8bc3d7a&CommunityKey=2b5e5c66-cc41-4aa5-92ee-018f5aa7dfc4)  | Draft proposal to address issues across versions/documents  | Tim H | 27-Mar-2025 | TC Meeting [March 27, 2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-27,-2025) | Sect 4.19 Usage Guide | Not Required |
 
 ### Previously Proposed Topics 
 | Topic | Actions | Spec | Profile | Test Cases | Usage Guide | Who | Open/ Closed | Due Date | Status |
