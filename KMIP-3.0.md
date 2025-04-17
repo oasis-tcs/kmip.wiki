@@ -38,7 +38,8 @@ The KMIP TC will test v3.0 functionality at TBA.
 **Base** = Topic affects a Base Profile <br>
 **Req** = Required <br>
 **Prov** = Provided <br>
-**Comp** = Complete
+**Comp** = Complete <br>
+**TBA** = To Be Advised
 
 ###  Pending Proposals
 | Topic | Actions | Spec | Profile | Test Cases | Usage Guide | Who | Open/ Closed | Due Date | Status |
