@@ -53,7 +53,7 @@
 - Judy is still waiting for the proposal submitters to provide the KMIP 3.0 Usage Guide content
 
 #### KMIP Comment
-- During the period between this and our last KMIP TC meeting a comment was submitted to the KMIP Comments List.  Greg S forwarded a copy to the KMIP mailing list [New External KMIP Comment} (https://groups.oasis-open.org/discussion/new-external-kmip-comment)
+- During the period between this and our last KMIP TC meeting a comment was submitted to the KMIP Comments List.  Greg S forwarded a copy to the KMIP mailing list [New External KMIP Comment](https://groups.oasis-open.org/discussion/new-external-kmip-comment)
 - Bruce R provided a summary of the comment for the TC.   Namely that the submitter appeared to be conflating the JSON Web Token concept and wanted to use the JSON-encoded KMIP Key Block within a signed JWT and was looking for a way to create this special token format and verify the signature on this token.   The submitter also noted that he did not want to use the KMIP protocol itself.
 - The TC agreed that it not in the best interest of either the JWT or KMIP standards bodies to implement/support this specialize token format especially since this does not map to any of the known customer use cases for KMIP.
 - Co-chairs will craft a polite response to the requestor to note that this usage of the JSON-encoded KMIP Key Block is out of scope of KMIP.
