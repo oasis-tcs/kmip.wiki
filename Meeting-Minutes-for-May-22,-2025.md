@@ -1,4 +1,3 @@
-## Meeting Minutes May 22, 2025
 ### Meeting commenced 17:01 PM US-EST
 
 #### Attendance
