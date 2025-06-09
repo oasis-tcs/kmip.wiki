@@ -30,9 +30,9 @@
 
 ### Latest Meetings
 
-[May 22,2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-May-22,-2025)
+[June 5,2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-5,-2025)
 
-[May 8,2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-May-8,-2025)
+[May 22,2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-May-22,-2025)
 
 # Areas of Interest
 
