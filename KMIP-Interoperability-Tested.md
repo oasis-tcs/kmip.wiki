@@ -4,32 +4,29 @@
 - Implementations are identified according to the applicable test documentation.
 - This list is moderated by the KMIP Interoperability Subcommittee Chair.
 
-| Company | Name | Interop (Year) | Conformance Tested |
-| :--- | :--- | :--- | :--- |
-| [Cryptsoft](https://cryptsoft.com/) | [KMIP C Client SDK](https://www.cryptsoft.com/index.html#kmipc) | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 | [Jan 2015](http://www.snia.org/forums/SSIF/kmip/results) |
-| [Cryptsoft](https://cryptsoft.com/) | [KMIP Java Client SDK](https://www.cryptsoft.com/index.html#kmipj) | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 | |
-| [Cryptsoft](https://cryptsoft.com/) | [KMIP CSharp Client SDK](https://www.cryptsoft.com/index.html#kmipcs) | 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 | |
-| [Cryptsoft](https://cryptsoft.com/) | [KMIP Python Client SDK](https://www.cryptsoft.com/index.html#kmippy) | 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 | |
-| [Cryptsoft](https://cryptsoft.com/) | [KMIP C++ Client SDK](https://www.cryptsoft.com/index.html#kmipcpp) | 2017, 2018, 2019, 2020, 2023 | |
-| [Cryptsoft](https://cryptsoft.com/) | [KMIP C Server SDK](https://www.cryptsoft.com/index.html#kmipc_server) | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 | [Nov 2014](http://www.snia.org/forums/SSIF/kmip/results) |
-| [Cryptsoft](https://cryptsoft.com/) | [KMIP Java Server SDK](https://www.cryptsoft.com/index.html#kmipj_server) | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 |  |
-| [Dell](http://dell.com/) | Dell Data Protection Server | 2014, 2015 |  |
-| [Fornetix](http://fornetix.com/) | [Fornetix Key Orchestration Server and Client](http://fornetix.com/) | 2015, 2016, 2017, 2018 | |
+| Company | Name | Interop (Year) | 
+| :--- | :--- | :--- | 
+| [Cryptsoft](https://cryptsoft.com/) | [KMIP C Client SDK](https://www.cryptsoft.com/index.html#kmipc) | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 |
+| [Cryptsoft](https://cryptsoft.com/) | [KMIP Java Client SDK](https://www.cryptsoft.com/index.html#kmipj) | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 | 
+| [Cryptsoft](https://cryptsoft.com/) | [KMIP CSharp Client SDK](https://www.cryptsoft.com/index.html#kmipcs) | 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 |
+| [Cryptsoft](https://cryptsoft.com/) | [KMIP Python Client SDK](https://www.cryptsoft.com/index.html#kmippy) | 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 | 
+| [Cryptsoft](https://cryptsoft.com/) | [KMIP C++ Client SDK](https://www.cryptsoft.com/index.html#kmipcpp) | 2017, 2018, 2019, 2020, 2023 | 
+| [Cryptsoft](https://cryptsoft.com/) | [KMIP C Server SDK](https://www.cryptsoft.com/index.html#kmipc_server) | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 |
+| [Cryptsoft](https://cryptsoft.com/) | [KMIP Java Server SDK](https://www.cryptsoft.com/index.html#kmipj_server) | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 | 
+| [Dell](http://dell.com/) | Dell Data Protection Server | 2014, 2015 | 
+| [Fornetix](http://fornetix.com/) | [Fornetix Key Orchestration Server and Client](http://fornetix.com/) | 2015, 2016, 2017, 2018 |
 | [Hancom Secure](https://www.hsecure.co.kr/en/) | [HancomSecure KeyManager](https://www.hsecure.co.kr/en/solutions/solution_list.php?cate_cd=0104) | 2017 |
 | [Hancom Secure](https://www.hsecure.co.kr/en/) | [HancomSecure KeyManager Client](https://www.hsecure.co.kr/en/solutions/solution_list.php?cate_cd=0104) | 2017 |
 | [HPE](http://hpe.com/) | [Enterprise Secure Key Manager](http://www.hpe.com/software/eskm) | 2012, 2013, 2014, 2015, 2016, 2017 | [Nov 2014](http://www.snia.org/forums/SSIF/kmip/results) |
 | [HPE](http://hpe.com/) | [Tape Library MSL Autoloder](https://www.hpe.com/us/en/product-catalog/storage/tape-automation.hits-12.html) |  | [Apr 2016](https://www.snia.org/forums/SSIF/kmip/results) |
 | [HPE](http://hpe.com/) | [Tape Library MSL 2024](https://www.hpe.com/us/en/product-catalog/storage/tape-automation.hits-12.html) | 2014 | [Apr 2016](https://www.snia.org/forums/SSIF/kmip/results) |
 | [HPE](http://hpe.com/) | [Tape Library MSL 4048](https://www.hpe.com/us/en/product-catalog/storage/tape-automation.hits-12.html) | 2014 | [Apr 2016](https://www.snia.org/forums/SSIF/kmip/results) |
-| [HPE](http://hpe.com/) | [Tape Library MSL 6480](https://www.hpe.com/us/en/product-catalog/storage/tape-automation.hits-12.html) |   | [Jul 2015](https://www.snia.org/forums/SSIF/kmip/results) |
-| [IBM](http://ibm.com/) | Research Server | 2010, 2011 | |
-| [IBM](http://ibm.com/) | Tivoli Key Lifecycle Manager | 2012, 2013 | |
-| [IBM](http://ibm.com/) | [Security Key Lifecycle Manager](http://www-03.ibm.com/software/products/en/key-lifecycle-manager/) | 2014, 2015, 2016, 2017, 2018 | [Jan 2016](https://www.snia.org/forums/SSIF/kmip/results) |
-| [Kryptus](https://www.kryptus.com/) | [Kryptus kNET HSM](https://www.kryptus.com/knet/) | 2017, 2018 | |
-| [Kryptus](https://www.kryptus.com/) | [Kryptus KMIP Python Client](https://www.kryptus.com/knet/) | 2018 | |
-| [Kryptus](https://www.kryptus.com/) | [Kryptus KMIP Java Client](https://www.kryptus.com/knet/) | | |
-| [Kryptus](https://www.kryptus.com/) | [Kryptus KMIP C++ Client](https://www.kryptus.com/knet/) | | |
-| [Kryptus](https://www.kryptus.com/) | [Kryptus KMIP JavaScript Client](https://www.kryptus.com/knet/) | | |
+| [HPE](http://hpe.com/) | [Tape Library MSL 6480](https://www.hpe.com/us/en/product-catalog/storage/tape-automation.hits-12.html) |   
+| [IBM](http://ibm.com/) | Research Server | 2010, 2011 | 
+| [IBM](http://ibm.com/) | Tivoli Key Lifecycle Manager | 2012, 2013 |
+| [IBM](http://ibm.com/) | [Security Key Lifecycle Manager](http://www-03.ibm.com/software/products/en/key-lifecycle-manager/) | 2014, 2015, 2016, 2017, 2018 | 
+| [Kryptus](https://www.kryptus.com/) | [Kryptus kNET HSM](https://www.kryptus.com/knet/) | 2017, 2018 | 
+| [Kryptus](https://www.kryptus.com/) | [Kryptus KMIP Python Client](https://www.kryptus.com/knet/) | 2018 |
 | [MicroFocus](https://www.microfocus.com/) | [Enterprise Secure Key Manager](https://software.microfocus.com/en-us/products/eskm-enterprise-secure-key-management/overview) | 2018 |
 | [NetApp](http://www.netapp.com/) | [NetApp Storage Encryption]([http://www.netapp.com/us/products/storage-security-systems/netapp-storage-encryption.aspx) | 2012, 2023 |
 | [Oracle](https://www.oracle.com/index.html) | Solaris Next | 2017 |
@@ -41,3 +38,6 @@
 | [Thales e-Security](https://www.thales-esecurity.com/) | [Vormetric Data Security Manager](https://www.thalesesecurity.com/products/data-encryption/vormetric-data-security-manager) | 2018 |
 | [Unbound](https://www.unboundtech.com/) | [Key-Control](https://www.unboundtech.com/product/unbound-key-control/) | 2018 |
 | [Vormetric](http://www.vormetric.com/) | [Data Security Manager](http://www.vormetric.com/products/enterprise-key-management/data-security-manager) | 2013, 2014, 2015 |
+
+
+Refer to [KMIP Implementations - Conformance Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Conformance-Tested) for details about the former [SNIA KMIP](https://snia.org/) conformance testing program results.
