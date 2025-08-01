@@ -12,5 +12,5 @@
 ### KMIP Implementations
 
 - [Interoperability Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Interoperability-Tested)
-- [Known](https://github.com/oasis-tcs/kmip/wiki/Known-KMIP-Implementations)
+- [Known Implementations](https://github.com/oasis-tcs/kmip/wiki/Known-KMIP-Implementations)
 - [Conformance Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Conformance-Tested)
