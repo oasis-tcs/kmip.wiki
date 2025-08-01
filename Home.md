@@ -2,7 +2,7 @@
 
 ### Releases
 - [3.1](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.1) (Planning)
-- [3.0](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.0) (Current Development version)
+- [3.0](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.0) (Current Development version) [Adds PQC support]
 - [2.1](http://docs.oasis-open.org/kmip/kmip-spec/v2.1/os/) (Current OASIS Standard version)
 - [2.0](https://docs.oasis-open.org/kmip/kmip-spec/v2.0/os/) [1.4](https://docs.oasis-open.org/kmip/spec/v1.4/os/) [1.3](https://docs.oasis-open.org/kmip/spec/v1.3/os/) [1.2](https://docs.oasis-open.org/kmip/spec/v1.2/os/) [1.1](https://docs.oasis-open.org/kmip/spec/v1.1/os/) [1.0](https://docs.oasis-open.org/kmip/spec/v1.0/os/) (Replaced/Superseded)
 
