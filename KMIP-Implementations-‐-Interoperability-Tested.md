@@ -1,5 +1,3 @@
-### KMIP Implementations - Interoperability Tested
-
 **Note:** The following implementations have participated in OASIS Interoperability Tests noted below.
 - Implementations are identified according to the applicable test documentation.
 - This list is moderated by the KMIP Interoperability Subcommittee Chair.
