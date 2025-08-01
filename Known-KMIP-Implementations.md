@@ -1,9 +1,6 @@
 **NOTE:** The Following list of known Commercial KMIP implementations that have been brought to the attention of the OASIS KMIP Technical Committee.
-- The KMIP TC in no way endorses these implementations nor does it make any statements as to the suitability, quality, availability or level of conformance to the KMIP Specification or Test Cases. 
-- This list is provided as a repository for the convenience of OASIS TC Members and parties interested in the adoption of interoperable key management.
-- Generally available for sale with **claimed** KMIP support and noted on a vendor web page as such; **or** an OASIS KMIP TC member can publicly state that some form of KMIP interoperability has been verified.
-- [Interoperability Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Interoperability-Tested)
-- [Conformance Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Conformance-Tested)
+- The KMIP TC in no way endorses these implementations nor does it make any statements as to the suitability, quality, availability or level of conformance to the KMIP Specification. 
+- Each item is either generally available for sale with **claimed** KMIP support and noted on a vendor web page as such; **or** an OASIS KMIP TC member has publicly stated that some form of KMIP interoperability has been verified.
 
 | Company | Name |
 | :--- | :--- |
@@ -50,4 +47,8 @@
 | [VMware](http://www.vmware.com/) | [vCenter 6.5](http://www.vmware.com/products/vcenter-server.html), [vSphere 6.5](http://www.vmware.com/products/vsphere.html), [vSAN 6.6](https://www.vmware.com/products/vsan.html) |
 | [Zettaset](http://www.zettaset.com/index.php) | [Orchestrator](http://www.zettaset.com/enterprise-hadoop-cluster-management.php) |
 
-- If you need updates performed to an entry for your company you can simply [open an issue](https://github.com/oasis-tcs/kmip/issues/new?template=Blank+issue) detailing the requested changes and it will be addressed.
+If you need updates performed to an entry for your company you can simply [open an issue](https://github.com/oasis-tcs/kmip/issues/new?template=Blank+issue) detailing the requested changes and it will be addressed.
+
+Refer to [KMIP Implementations - Interoperability Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Interoperability-Tested) for the list of known implementations that have participated in a KMIP TC interoperability test.
+
+Refer to [KMIP Implementations - Conformance Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Conformance-Tested) for details about the former [SNIA KMIP](https://snia.org/) conformance testing program results.
