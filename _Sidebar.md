@@ -34,10 +34,10 @@
 
 [June 26,2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-June-26,-2025)
 
-# Areas of Interest
+# KMIP Implementations 
 
-[KMIP Implementations - Interoperability Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Interoperability-Tested)
+[Interoperability Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Interoperability-Tested)
 
-[KMIP Implementations - Known](https://github.com/oasis-tcs/kmip/wiki/Known-KMIP-Implementations)
+[Known](https://github.com/oasis-tcs/kmip/wiki/Known-KMIP-Implementations)
 
-[KMIP Implementations - Conformance Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Conformance-Tested)
+[Conformance Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Conformance-Tested)
