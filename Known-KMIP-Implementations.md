@@ -1,15 +1,9 @@
-**NOTE:** The Following list of known KMIP implementations that have been brought to the attention of the OASIS KMIP Technical Committee.
+**NOTE:** The Following list of known Commercial KMIP implementations that have been brought to the attention of the OASIS KMIP Technical Committee.
 - The KMIP TC in no way endorses these implementations nor does it make any statements as to the suitability, quality, availability or level of conformance to the KMIP Specification or Test Cases. 
 - This list is provided as a repository for the convenience of OASIS TC Members and parties interested in the adoption of interoperable key management.
-- If you need updates performed to an entry for your company you can simply [open an issue](https://github.com/oasis-tcs/kmip/issues/new?template=Blank+issue) detailing the requested changes and it will be addressed.
+- Generally available for sale with **claimed** KMIP support and noted on a vendor web page as such; **or** an OASIS KMIP TC member can publicly state that some form of KMIP interoperability has been verified.
 - [Interoperability Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Interoperability-Tested)
 - [Conformance Tested](https://github.com/oasis-tcs/kmip/wiki/KMIP-Implementations-%E2%80%90-Conformance-Tested)
-
-### Commercially Available KMIP Products
-
-**NOTE:** As a general guide, an implementations noted as Commercially Available KMIP Product is included if:
-- it is generally available for sale with **claimed** KMIP support and noted on a vendor web page as such; **or**
-- an OASIS KMIP TC member can publicly state that some form of KMIP interoperability has been verified.
 
 | Company | Name |
 | :--- | :--- |
@@ -55,3 +49,5 @@
 | [Venafi](https://www.venafi.com/) | [Trust Protection Platform](https://www.venafi.com/products/trust-protection-platform/) |
 | [VMware](http://www.vmware.com/) | [vCenter 6.5](http://www.vmware.com/products/vcenter-server.html), [vSphere 6.5](http://www.vmware.com/products/vsphere.html), [vSAN 6.6](https://www.vmware.com/products/vsan.html) |
 | [Zettaset](http://www.zettaset.com/index.php) | [Orchestrator](http://www.zettaset.com/enterprise-hadoop-cluster-management.php) |
+
+- If you need updates performed to an entry for your company you can simply [open an issue](https://github.com/oasis-tcs/kmip/issues/new?template=Blank+issue) detailing the requested changes and it will be addressed.
