@@ -9,7 +9,7 @@
 |Rich, Bruce |Cryptsoft |
 
 - 4 of 8 Eligible Attendees
-- 100%
+- 50%
 - Quorum Not Achieved
 
 ### Proposed Agenda
