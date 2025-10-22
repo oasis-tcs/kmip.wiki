@@ -4,7 +4,7 @@ Voter Eligibility Requirements
 
 | | Azarsky, Asaf (NetApp) | Bartell, Jeff (Individual) | Chevalier, Tim (NetApp) | Cox, Tony (TC Logic) | Furlong, Judith (Dell) | Gaikwad, Deepak (Dell) | Hudson, Tim (Cryptsoft) | Marshall, Scott (Cryptsoft) | Rich, Bruce (Cryptsoft) | Scott, Greg (Cryptsoft) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Eligible | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| Eligible | Yes| Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | No |
 | October 9, 2025 | X | X | X | X | X | X |  | X | X |  |
 | September 11, 2025 | X | X | X |  | X | X |  | X | X |  |
 | August 21, 2025 (no quorum) |  | -- | -- | -- | -- | -- | -- | -- | -- | |
