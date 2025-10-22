@@ -58,8 +58,8 @@
 - Judy replied stating that the reference to Process Stop Date should be changed to Protect Stop Date and that it will be corrected in the next KMIP v3.0 working draft.
 - The task [change wording to Protect Stop Date in the Spec](https://github.com/oasis-tcs/kmip/issues/39) has been created in the KMIP TC Project Board.
 
-### [KMIP (GitHub) Project Board](https://github.com/orgs/oasis-tcs/projects/15/views/2)
-- A walkthrough of the project board was done, showing the work items for the TC and KMIP versions 3.0 and 3.1.
+### KMIP (GitHub) Project Board
+- A walkthrough of the [KMIP (GitHub) Project Board](https://github.com/orgs/oasis-tcs/projects/15/views/2) was done, showing the work items for the TC and KMIP versions 3.0 and 3.1.
 - Tasks from the old KMIP Wiki were created for all the KMIP 3.0 and 3.1 proposals. Approval dates and notes were added as comments to the tasks. 
 - When a new work item is identified during a TC meeting, a new task will be created for that work item and included  in the minutes.
 - A GitHub account is required to collaborate on the Wiki and Project Board. If you haven't already, send Jeff or Judy your GitHub account and they will get you added. 
