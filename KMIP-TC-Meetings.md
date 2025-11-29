@@ -5,7 +5,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 ## 2025
 
 #### November 2025
-- [November 20, 2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-November-20,-2025) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73028&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- [November 20, 2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-November-20,-2025) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73091&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 - [November 6, 2025](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-November-6,-2025) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73028&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 #### October 2025
