@@ -6,7 +6,7 @@ Jump to: [2026](#2026), [2025](#2025), [2024](#2024), [2023](#2023), [2022](#202
 
 #### January 2026
 
-- [January 15, 20267](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-January-15,-2026) 
+- [January 15, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-January-15,-2026) 
 
 ## 2025
 
