@@ -48,6 +48,7 @@
 | [Utimaco](https://hsm.utimaco.com/) | [Enterprise Secure Key Manager](https://hsm.utimaco.com/products-hardware-security-modules/key-management/eskm/) |
 | [Venafi](https://www.venafi.com/) | [Trust Protection Platform](https://www.venafi.com/products/trust-protection-platform/) |
 | [VMware](http://www.vmware.com/) | [vCenter 6.5](http://www.vmware.com/products/vcenter-server.html), [vSphere 6.5](http://www.vmware.com/products/vsphere.html), [vSAN 6.6](https://www.vmware.com/products/vsan.html) |
+| [xFusion](https://www.xfusion.com/en) | [iBMC](https://www.xfusion.com/en/product/intelligent-management/ibmc) |
 | [Zettaset](http://www.zettaset.com/index.php) | [Orchestrator](http://www.zettaset.com/enterprise-hadoop-cluster-management.php) |
 
 If you need updates performed to an entry for your company you can simply [open an issue](https://github.com/oasis-tcs/kmip/issues/new?template=Blank+issue) detailing the requested changes and it will be addressed.
