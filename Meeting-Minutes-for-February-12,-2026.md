@@ -1,4 +1,3 @@
-## Meeting Minutes February 12, 2026
 ### Meeting commenced 17:01 PM US-EST
 
 #### Attendance
