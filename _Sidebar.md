@@ -22,7 +22,7 @@
 
 [February 12, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-February-12,-2026)
 
-[January 29, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-January-29,-2026)
+[February 26, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-February-26,-2026)
 
 # KMIP Implementations 
 
