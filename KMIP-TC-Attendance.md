@@ -1,3 +1,6 @@
+Leave of Absence
+- The process for requesting a Leave of absence can be found on the OASIS site - [OASIS TC Handbook - Requesting a Leave of Absence](https://docs.oasis-open.org/TChandbook/Tasks/LeaveOfAbsence.html) 
+
 Voter Eligibility Requirements
 - Voting Members who are absent from two consecutive [Meetings](https://www.oasis-open.org/policies-guidelines/oasis-defined-terms-2018-05-22#dMeeting) of the TC (as recorded in the minutes) lose their voting rights at the end of the second Meeting missed.
 - Members who lack voting rights shall gain voting rights at the close of the second consecutive Meeting of the TC that they attend.  
