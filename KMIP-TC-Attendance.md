@@ -36,6 +36,10 @@ Voter Eligibility Requirements
 | February 27, 2025 | | | X | X | X | X | X | X | X | X |
 | February 13, 2025 | | X | X | X | X | X | X | X | X | X |
 | January 16, 2025 | | X | X | X | X | X | X | X | X | X |
+
+### 2024
+| | Azarsky, Asaf (NetApp) | Bartell, Jeff (Individual) | Chevalier, Tim (NetApp) | Cox, Tony (TC Logic) | Furlong, Judith (Dell) | Gaikwad, Deepak (Dell) | Hudson, Tim (Cryptsoft) | Marshall, Scott (Cryptsoft) | Rich, Bruce (Cryptsoft) | Scott, Greg (Cryptsoft) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | December 12,2024 | | X | X | X | X | X | X | X | X | X |
 | November 14,2024 | |  | X |  | X | X | X | X | X | X |
 | October 17,2024 | |  | X | X | X | X | X | X | X | X |
