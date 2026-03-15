@@ -6,14 +6,18 @@ Voter Eligibility Requirements
 - Members who lack voting rights shall gain voting rights at the close of the second consecutive Meeting of the TC that they attend.  
 
 ### 2026
+| | Azarsky, Asaf (NetApp) | Bartell, Jeff (Individual) | Chevalier, Tim (NetApp) | Cox, Tony (TC Logic) | Furlong, Judith (Dell) | Gaikwad, Deepak (Dell) | Hudson, Tim (Cryptsoft) | Marshall, Scott (Cryptsoft) | Rich, Bruce (Cryptsoft) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Eligible | Yes | Yes | Yes | No | Yes | Yes | Yes | Yes | Yes | No |
+| Match 12, 2026 | | X | X |  | X | X | | X | X |
+| February 26, 2026 | X | X | X |  | X | X | X | X | X |
+| February 12, 2026 | X | X | X |  | X | X | X | X | X |
+| January 29, 2026 | X | X |  |  | X | X | X | X | X |
+| January 15, 2026 |  | X |  |  | X | X | X | X | X |
+
+### 2025
 | | Azarsky, Asaf (NetApp) | Bartell, Jeff (Individual) | Chevalier, Tim (NetApp) | Cox, Tony (TC Logic) | Furlong, Judith (Dell) | Gaikwad, Deepak (Dell) | Hudson, Tim (Cryptsoft) | Marshall, Scott (Cryptsoft) | Rich, Bruce (Cryptsoft) | Scott, Greg (Cryptsoft) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Eligible | Yes | Yes | Yes | No | Yes | Yes | Yes | Yes | Yes | No |
-| Match 12, 2026 | | X | X |  | X | X | | X | X | |
-| February 26, 2026 | X | X | X |  | X | X | X | X | X | |
-| February 12, 2026 | X | X | X |  | X | X | X | X | X | |
-| January 29, 2026 | X | X |  |  | X | X | X | X | X | |
-| January 15, 2026 |  | X |  |  | X | X | X | X | X | |
 | December 11, 2025 | X | X | X |  | X | X |  | X | X | |
 | November 20, 2025 | X | X | X | X | X | X | X | X | X | |
 | November 6, 2025 |  | X |  | X | X | X | X |  | X | |
