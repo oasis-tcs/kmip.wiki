@@ -65,7 +65,7 @@
     - There were no objections to the recommendation. 
 	- [Certificate Revocation List](https://github.com/oasis-tcs/kmip/issues/49) was created for KMIP 3.0.
   - Passing Attestation Data
-    - A Spec Change proposal is needed. KMIP TC to further review. 
+    - A proposal is needed for the spec update. KMIP TC to review further. 
 	- [Passing Attestation Data](https://github.com/oasis-tcs/kmip/issues/50) was created for KMIP 3.1.
 
 ### F2F Meeting (April 24, 2026) Logistics
