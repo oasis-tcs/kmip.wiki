@@ -20,9 +20,9 @@
 
 ### Latest Meetings
 
-[April 9, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-April-9,-2026)
+[April 23, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-April-23,-2026) (F2F)
 
-[March 12, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-12,-2026)
+[April 9, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-April-9,-2026)
 
 # KMIP Implementations 
 
