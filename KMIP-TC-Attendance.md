@@ -9,6 +9,7 @@ Voter Eligibility Requirements
 | | Azarsky, Asaf (NetApp) | Bartell, Jeff (Individual) | Chevalier, Tim (NetApp) | Cox, Tony (TC Logic) | Furlong, Judith (Dell) | Gaikwad, Deepak (Dell) | Hudson, Tim (Cryptsoft) | Marshall, Scott (Cryptsoft) | Rich, Bruce (Cryptsoft) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Eligible | Yes | Yes | Yes | No | Yes | Yes | Yes | Yes | Yes |
+| June 4, 2026 | X | X | X | | X | X |  | X | LoA |
 | May 21, 2026 | X | X | X | X | X | X |  | X | LoA |
 | May 7, 2026 | X | X | X | X | X | X | X | X | X |
 | April 24, 2026 | X | X | X | | X | | X | X | X |
