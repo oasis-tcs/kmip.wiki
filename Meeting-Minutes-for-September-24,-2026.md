@@ -60,7 +60,7 @@
 
 ##### KMIP 3.0 Usage Guide CN01
 
-### Motion that the TC approve [KMIP Usage Guide v3.0 WD3](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73342&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) as Committee Note Draft 02 and designate the docx version of the note as authoritative.
+### Motion that the TC approve [KMIP Usage Guide v3.0 CND02](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73522&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c) as Committee Note Draft 02 and designate the docx version of the note as authoritative.
 * Judy moves, Tim C seconds. No objections, abstentions, or comments. Motion approved.
 
 * The motion to make it the Committee Note for KMIP 3.0 will be made after the rest of the documents are done to make sure there are no content and/or link changes.
