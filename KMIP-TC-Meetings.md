@@ -5,7 +5,7 @@ Jump to: [2026](#2026), [2025](#2025), [2024](#2024), [2023](#2023), [2022](#202
 ## 2026
 
 #### October 2026
-- [October 8, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-September-24,-2026) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73564&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
+- [October 8, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-October-8,-2026) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73578&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
 
 #### September 2026
 - [September 24, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-September-24,-2026) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73564&wg_id=39d0c648-0a66-4f46-b343-018dc7d3f19c)
