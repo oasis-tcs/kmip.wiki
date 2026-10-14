@@ -12,7 +12,6 @@
 |Marshall, Scott|Cryptsoft|
 |Rich, Bruce|Cryptsoft|
 
-
 * 7 of 9 Eligible Attendees
 * 77.8% Quorum Achieved
 
@@ -71,7 +70,7 @@
 
 ### New Business
 #### OASIS Board of Directors
-* [The ballot for selecting members of the OASIS Open Board of Directors is open and extended for a week](https://groups.oasis-open.org/discussion/oasis-board-of-directors-vote-in-the-oasis-board-election-by-october-12)
+* [Voting for selecting members of the OASIS Open Board of Directors has been extended a week](https://groups.oasis-open.org/discussion/oasis-board-of-directors-vote-in-the-oasis-board-election-by-october-12)
 * Voting now closes on Monday, October 19 at 9:00pm ET.
 * Please encourage your company’s OASIS voting member to cast their ballot.
 
