@@ -20,9 +20,9 @@
 
 ### Latest Meetings
 
-[November 5, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-November-5,-2026)
+[November 19, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-November-19,-2026)
 
-[October 22, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-October-22,-2026)
+[November 5, 2026](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-November-5,-2026)
 
 # KMIP Implementations 
 
